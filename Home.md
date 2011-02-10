@@ -7,13 +7,12 @@ If you have a suggestion or discovered a bug, please [create an issue](https://g
 
 Also if you want to collaborate with this project, send us a patch and we would be glad to receive and merge it.
 
-## How-to start
+## About the developers
+Mconf-Web is part of the project Mconf: [http://www.inf.ufrgs.br/prav/gtmconf](http://www.inf.ufrgs.br/prav/gtmconf)
 
-* TODO...
-
-## Other libraries
-
-* **bigbluebutton-api-ruby**: A library to access the BigBlueButton API in Ruby applications. Developed to be used in Mconf-Web. At [https://github.com/mconf/bigbluebutton-api-ruby](https://github.com/mconf/bigbluebutton-api-ruby)
+* Leonardo Daronco (leonardodaronco@gmail.com)
+* Felipe Cecagno (fcecagno@gmail.com)
+* Alessandra Leonhardt (ale.lionheart@gmail.com)
 
 ## Mconf-Web uses
 
@@ -33,7 +32,10 @@ Big Blue Button (BBB) is the webconferencing system used by Mconf-Web. BBB is de
 
 As VCC uses Isabel, Mconf-Web uses BBB.
 
-## About the developers
-* Leonardo Daronco (leonardodaronco@gmail.com)
-* Felipe Cecagno (fcecagno@gmail.com)
-* Alessandra Leonhardt (ale.lionheart@gmail.com)
+## Other libraries
+
+* **bigbluebutton-api-ruby**: A library to access the BigBlueButton API in Ruby applications. Developed to be used in Mconf-Web. At [https://github.com/mconf/bigbluebutton-api-ruby](https://github.com/mconf/bigbluebutton-api-ruby)
+
+## How-to start
+
+* TODO...
