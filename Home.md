@@ -7,7 +7,15 @@ If you have a suggestion or discovered a bug, please [create an issue](https://g
 
 Also if you want to collaborate with this project, send us a patch and we would be glad to receive and merge it.
 
-## Mconf-Web uses:
+## How-to start
+
+* TODO...
+
+## Other libraries
+
+* **bigbluebutton-api-ruby**: A library to access the BigBlueButton API in Ruby applications. Developed to be used in Mconf-Web. At [https://github.com/mconf/bigbluebutton-api-ruby](https://github.com/mconf/bigbluebutton-api-ruby)
+
+## Mconf-Web uses
 
 Technologies and systems used in this project.
 
