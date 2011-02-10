@@ -1,10 +1,17 @@
 Mconf-Web is the social network in the Mconf webconferencing system. It is developed using Ruby on Rails and is a fork of the VCC project ([https://github.com/ging/vcc](https://github.com/ging/vcc)).
+If you would like more information about this project, please visit [http://www.inf.ufrgs.br/prav/gtmconf](http://www.inf.ufrgs.br/prav/gtmconf) (Portuguese and English).
+
+If you like this project and want to give us some feedback, please contact [mconf.prav@gmail.com](mconf.prav@gmail.com) :)
+
+If you have a suggestion or discovered a bug, please [create an issue](https://github.com/mconf/mconf-web/issues).
+
+Also if you want to collaborate with this project, send us a patch and we would be glad to receive and merge it.
 
 ## Mconf-Web uses:
 
-### VCC (Virtual Conference Centre)
-
 Technologies and systems used in this project.
+
+### VCC (Virtual Conference Centre)
 
 VCC (now know as Global Plaza) is a project developed in Ruby on Rails to provide a virtual event service for the Internet. It uses the Isabel system to provide webconferencing.
 
