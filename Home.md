@@ -38,4 +38,18 @@ As VCC uses Isabel, Mconf-Web uses BBB.
 
 ## How-to start
 
-* TODO...
+* Install ruby using rvm (http://rvm.beginrescueend.com/)
+  * Quick steps:
+    * `bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )`
+    * The project currently uses rvm 1.2.6
+    * Add the following line to your ~/.bashrc or ~/.bash_profile:
+    * `[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"  # This loads RVM into a shell session.`
+    * Start a new prompt or load source in the current shell with:
+    * `source ~/.rvm/scripts/rvm`
+    * Run `rvm notes` and install the packages under "For Ruby (MRI & ree)"
+    * Mconf-Web uses rubygems 1.5.0. If needed, you can specify the version with:
+    * `rvm rubygems 1.5.0`
+* Run `script/setup`
+  * It will install all system packages and all gems needed
+
+
