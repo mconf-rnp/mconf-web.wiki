@@ -26,24 +26,25 @@ You can find the Global Plaza project running at: [http://www.globalplaza.org/](
 
 Mconf-Web is actually a fork of VCC. It's source code can be found at [https://github.com/ging/vcc](https://github.com/ging/vcc)
 
-### Big Blue Button
+### BigBlueButton
 
-Big Blue Button (BBB) is the webconferencing system used by Mconf-Web. BBB is developed in Java and Flash, and is one of the best open source webconferencing softwares (if not the best) today. You can find it at: [http://www.bigbluebutton.org/](http://www.bigbluebutton.org/)
+BigBlueButton (BBB) is the webconferencing system used by Mconf-Web. BBB is developed in Java and Flash, and is one of the best open source webconferencing softwares (if not the best) today. You can find it at: [http://www.bigbluebutton.org/](http://www.bigbluebutton.org/)
 
 As VCC uses Isabel, Mconf-Web uses BBB.
 
 ## Other libraries
 
-* **bigbluebutton-api-ruby**: A library to access the BigBlueButton API in Ruby applications. Developed to be used in Mconf-Web. At [https://github.com/mconf/bigbluebutton-api-ruby](https://github.com/mconf/bigbluebutton-api-ruby)
+* **bigbluebutton-api-ruby** ([https://github.com/mconf/bigbluebutton-api-ruby](https://github.com/mconf/bigbluebutton-api-ruby)): A library to access the BigBlueButton API in Ruby applications. Developed to be used in Mconf-Web.
 
-## How-to start
+## How to start
 
-* Install ruby using rvm (http://rvm.beginrescueend.com/)
+* Install ruby using rvm ([http://rvm.beginrescueend.com/](http://rvm.beginrescueend.com/))
     * Quick steps to install rvm (the project currently uses rvm 1.2.6):
         * Run: `bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )`
         * Add the following line to your ~/.bashrc or ~/.bash_profile:
         * `'[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"  # This loads RVM into a shell session.`
         * Start a new prompt or load source in the current shell with: `source ~/.rvm/scripts/rvm`
+            * To check if it worked, run `type rvm | head -1` and it should output `rvm is a function`
         * Run `rvm notes` and install the packages under "For Ruby (MRI & ree)"
         * Mconf-Web uses rubygems 1.5.0. If needed, you can specify the version with: `rvm rubygems 1.5.0`
 * Run `script/setup`: it will install all system packages and all gems needed
