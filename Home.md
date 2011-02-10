@@ -39,17 +39,21 @@ As VCC uses Isabel, Mconf-Web uses BBB.
 ## How-to start
 
 * Install ruby using rvm (http://rvm.beginrescueend.com/)
-  * Quick steps:
-    * `bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )`
-    * The project currently uses rvm 1.2.6
+    * Quick steps to install rvm (the project currently uses rvm 1.2.6):
+    * Run: `bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )`
     * Add the following line to your ~/.bashrc or ~/.bash_profile:
-    * `[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"  # This loads RVM into a shell session.`
-    * Start a new prompt or load source in the current shell with:
-    * `source ~/.rvm/scripts/rvm`
+    * `'[[ -s "$HOME/.rvm/scripts/rvm" ]] && . "$HOME/.rvm/scripts/rvm"  # This loads RVM into a shell session.`
+    * Start a new prompt or load source in the current shell with: `source ~/.rvm/scripts/rvm`
     * Run `rvm notes` and install the packages under "For Ruby (MRI & ree)"
-    * Mconf-Web uses rubygems 1.5.0. If needed, you can specify the version with:
-    * `rvm rubygems 1.5.0`
-* Run `script/setup`
-  * It will install all system packages and all gems needed
+    * Mconf-Web uses rubygems 1.5.0. If needed, you can specify the version with: `rvm rubygems 1.5.0`
+* Run `script/setup`: it will install all system packages and all gems needed
+* If everything goes well, you can now configure the database and mailer
+  * The script `setup` will create these files for you, but you need to open and configure them
+  * Database: `config/database.yml`    
+  * Mailer: `config/initializers/mail_conf.rb`
 
+### Troubleshooting:
 
+* If you have problems such as "no such file to load -- sqlite3", `setup` might not have installed everything. Run `script/setup` without parameters to see the available commands. You might need to:
+  * Install all packages: `script/setup development packages`
+  * Install all gems: `script/setup development gems`
