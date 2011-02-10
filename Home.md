@@ -1,5 +1,5 @@
 Mconf-Web is the social network in the Mconf webconferencing system. It is developed using Ruby on Rails and is a fork of the VCC project ([https://github.com/ging/vcc](https://github.com/ging/vcc)).
-If you would like more information about this project, please visit [http://www.inf.ufrgs.br/prav/gtmconf](http://www.inf.ufrgs.br/prav/gtmconf) (Portuguese and English).
+If you want more information about this project, please visit [http://www.inf.ufrgs.br/prav/gtmconf](http://www.inf.ufrgs.br/prav/gtmconf) (Portuguese and English).
 
 If you like this project and want to give us some feedback, please contact [mconf.prav@gmail.com](mconf.prav@gmail.com) :)
 
