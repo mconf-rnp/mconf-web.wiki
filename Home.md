@@ -38,6 +38,8 @@ As VCC uses Isabel, Mconf-Web uses BBB.
 
 ## How to start
 
+Setting up the development environment:
+
 * Install ruby using rvm ([http://rvm.beginrescueend.com/](http://rvm.beginrescueend.com/))
     * Quick steps to install rvm (the project currently uses rvm 1.2.6):
         * Run: `bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )`
@@ -47,11 +49,14 @@ As VCC uses Isabel, Mconf-Web uses BBB.
             * To check if it worked, run `type rvm | head -1` and it should output `rvm is a function`
         * Run `rvm notes` and install the packages under "For Ruby (MRI & ree)"
         * Mconf-Web uses rubygems 1.5.0. If needed, you can specify the version with: `rvm rubygems 1.5.0`
-* Run `script/setup`: it will install all system packages and all gems needed
-* If everything goes well, you can now configure the database and the mailer
+* Install the bundler: `gem install bundler`
+* Run `script/setup` to install the system packages needed
+* Run `bundle install` to install all gems
+* Configure the database and the mailer
   * The script `setup` will create these files for you, but you need to open and configure them
   * Database: `config/database.yml`    
   * Mailer: `config/initializers/mail_conf.rb`
+* Run `rake setup:development`
 
 ### Troubleshooting:
 
