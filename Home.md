@@ -49,7 +49,7 @@ Setting up the development environment:
             * To check if it worked, run `type rvm | head -1` and it should output `rvm is a function`
         * Run `rvm notes` and install the packages under "For Ruby (MRI & ree)"
         * Mconf-Web uses rubygems 1.5.0. If needed, you can specify the version with: `rvm rubygems 1.5.0`
-* Install the bundler: `gem install bundler`
+* Install bundler: `gem install bundler`
 * Run `script/setup` to install the system packages needed
 * Run `bundle install` to install all gems
 * Configure the database and the mailer
@@ -57,10 +57,3 @@ Setting up the development environment:
   * Database: `config/database.yml`    
   * Mailer: `config/initializers/mail_conf.rb`
 * Run `rake setup:development`
-
-### Troubleshooting:
-
-If you have problems such as "no such file to load -- sqlite3", `setup` might not have installed everything. Run `script/setup` without parameters to see the available commands. You might need to:
-
-* Install all packages: `script/setup development packages`
-* Install all gems: `script/setup development gems`
