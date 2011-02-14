@@ -57,4 +57,8 @@ Setting up the development environment:
   * Database: `config/database.yml`    
   * Mailer: `config/initializers/mail_conf.rb`
 * Run `rake setup:development`
-* Start the server with `script/server`
+
+Then you can:
+
+* Start the server with `script/server` and navigate to `localhost:3000`
+* Run tests with `rake spec`
