@@ -1,1 +1,1 @@
-Check our wiki at [[http://code.google.com/p/mconf/wiki/MconfWeb]].
+Our wiki is hosted at [[http://code.google.com/p/mconf/wiki/MconfWeb]].
