@@ -6,8 +6,7 @@
 * [[Deployment|Mconf-Web-Deployment]]
    * [[Deployment Guide|Mconf-Web-Deployment-Manual]]
    * [[Using Capistrano|Mconf-Web-Deployment-With-Capistrano]]
-* Collaborate
-   * [[Translating the application|Mconf-Web-Localization]]
+* [[Translating the application|Mconf-Web-Localization]]
 * Index: quick links to several guides
    * [[Configuring the website|Mconf-Web-Configuring]]
    * For deployment
