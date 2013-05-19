@@ -4,7 +4,16 @@ The latest stable version of Mconf-web uses **Rails 3** and **Ruby 1.9.2-p290**.
 
 ### Manual setup
 
-* First, install Ruby. We recommend the use of [RVM](http://rvm.beginrescueend.com/). See [this page](http://beginrescueend.com/rvm/install/) to now how to install it (use the single-user installation). After RVM is installed, install Ruby and create a gemset for mconf with:
+* First, you need to install some system packages used by Mconf-web (you can also see this list of packages [in this file](https://github.com/mconf/mconf-web/blob/master/config/packages.ubuntu) in our repository):
+
+    ```bash
+sudo apt-get install wget make curl git-core libruby aspell-es aspell-en libxml2-dev \
+                     libxslt1-dev libmagickcore-dev libmagickwand-dev imagemagick \
+                     libmysqlclient-dev mysql-server zlib1g-dev build-essential \
+                     libreadline-dev libsqlite3-dev
+    ```
+
+* Then install Ruby. We recommend the use of [RVM](http://rvm.beginrescueend.com/). See [this page](http://beginrescueend.com/rvm/install/) to now how to install it (use the single-user installation). After RVM is installed, install Ruby and create a gemset for mconf with:
 
     ```bash
 rvm install 1.9.2-p290
@@ -16,15 +25,6 @@ rvm use --default 1.9.2-p290@mconf
 
     ```bash
 git clone git://github.com/mconf/mconf-web.git
-    ```
-
-* To proceed, you need to install some system packages used by Mconf-web (you can also see this list of packages [in this file](https://github.com/mconf/mconf-web/blob/master/config/packages.ubuntu) in our repository):
-
-    ```bash
-sudo apt-get install wget make curl git-core libruby aspell-es aspell-en libxml2-dev \
-                          libxslt1-dev libmagickcore-dev libmagickwand-dev imagemagick \
-                          libmysqlclient-dev mysql-server zlib1g-dev build-essential \
-                          libreadline-dev libsqlite3-dev
     ```
 
 * Install gems and git submodules with:
