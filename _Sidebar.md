@@ -1,13 +1,13 @@
 * [[Road Map and changelog|Mconf-Web-RoadMap]]
 * [[Development|Mconf-Web-Development]]
-   * [[Configuration files|Mconf-Web-Setup-Conf]]
+   * [[Configuration files|Mconf-Web-Configuration-Files]]
    * [[Tips|Mconf-Web-Development-Tips]]
    * [[Testing|Mconf-Web-Testing]]
 * [[Deployment|Mconf-Web-Deployment]]
    * [[Deployment Guide|Mconf-Web-Deployment-Manual]]
    * [[Using Capistrano|Mconf-Web-Deployment-With-Capistrano]]
 * [[Translating the application|Mconf-Web-Localization]]
-* Index: quick links to several guides
+* Quick links index
    * [[Configuring the website|Mconf-Web-Configuring]]
    * For deployment
       * [[Use SSL/HTTPS|Mconf-Web-SSL]]
