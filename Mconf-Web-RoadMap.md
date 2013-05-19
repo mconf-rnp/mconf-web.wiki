@@ -46,8 +46,8 @@ Released: Feb 7th, 2012.
 * New rake tasks `mconf:analytics:init` and `mconf:analytics:update` that fetch information from Google Analytics to show the number of pageviews for the spaces in Mconf-Web.
 * The gem `whenever` is being used to setup the crontab. See more in the update notes.
 * Updated `bigbluebutton_rails` to a version with support to BigBlueButton 0.8.
-* Emails are now sent in the receiver's language (Issue 275).
-* Added digest emails (with recent activity in the spaces) to be sent daily or weekly if requested by the user (Issue 287).
+* #321: Emails are now sent in the receiver's language.
+* #322: Added digest emails (with recent activity in the spaces) to be sent daily or weekly if requested by the user.
 
 Update notes:
 
@@ -70,10 +70,10 @@ See also:
 Released: Nov 1st, 2011.
 
 * `setup_conf.yml` is now optional and only used to create the seed data in the database.
-* First version of the federated login using Shibboleth (Issue 198).
+* #291: First version of the federated login using Shibboleth.
 * Several parameters that were only configurable via `setup_conf.yml` or command line are now available in the website interface (in the "manage" area).
 * Users can request a resend of the confirmation email if needed (to confirm their registration).
-* Mconf-Web can be used with SSL (Issue 262).
+* #314: Mconf-Web can be used with SSL.
 * Better email and success notices when a webconference invitation is sent.
 
 See also:
@@ -86,10 +86,10 @@ See also:
 
 Released: Oct 7th, 2011.
 
-* User rooms can be set as private (Issue 241).
+* #306: User rooms can be set as private.
 * Layout changes in the homepage: focusing the spaces, now in the center.
 * Layout fixes for Internet Explorer.
-* Admin users can set other users as admins (Issue 165).
+* #273: Admin users can set other users as admins.
 * `mconf-web-conf` version 0.3 with several changes: RVM is installed as multi-user and capistrano is not required anymore. (1)
 * Using [god](http://god.rubyforge.org/) to monitor processes (only delayed_job currently). (2)
 * Several other bug fixes.
@@ -123,9 +123,9 @@ Released: Sept 5th, 2011.
 * New FAQ and Help pages.
 * Users now have only one permanent webconference room.
 * Integration with Mconf-Mobile.
-* Improved permission check for BigBlueButton rooms and servers (Issue 107).
-* Added a feedback page that is shown when the user logs out of a webconference (Issue 188).
-* Improvements in the script mconf-web-conf, specially to use Mconf-Web with Apache (Issue 190).
+* #237: Improved permission check for BigBlueButton rooms and servers.
+* #286: Added a feedback page that is shown when the user logs out of a webconference.
+* #288: Improvements in the script mconf-web-conf, specially to use Mconf-Web with Apache.
 * Several other bug fixes and cleanup in the website.
 
 See also:
@@ -153,11 +153,11 @@ See also:
 
 Released: Jun 1st, 2011.
 
-* Migration of VCC to Rails 3 (Issue 9)
-* Branding of VCC to become Mconf-Web (Issue 11)
+* #201: Migration of VCC to Rails 3.
+* #203: Branding of VCC to become Mconf-Web.
 * First integration of BBB in Mconf-Web using `bigbluebutton_rails`.
-  * Every space has a webconference room (Issue 25)
-  * Users can create webconferences from their home page (Issue 26)
+  * #206: Every space has a webconference room.
+  * #207: Users can create webconferences from their home page.
 * First version in production and documentation on [[how to setup a production server|Mconf-Web-Deployment]]
 * Several other bugs and features implemented.
 
