@@ -39,7 +39,7 @@ You can also setup ssh keys to avoid the need to enter a password every time you
 
 **In your development machine:**
 
-At first, configure the file `config/deploy/conf.yml`. See how to [[here|Mconf-Web-Deployment-With-Capistrano#Configurations]].
+At first, configure the file `config/deploy/conf.yml`. See how to [[here|Mconf-Web-Deployment-with-Capistrano#configurations]].
 
 Now you can finally run a capistrano command that will setup the application in your production server:
 
