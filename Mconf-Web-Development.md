@@ -42,8 +42,8 @@ rake setup:basic
     ```
 
 * Configuration files. The command above created some files that you need to configure to be able to run the application. They are already formatted with a standard structure, but some information is sensible and unique for each setup, so *you really need* to edit them. The files are:
-  * `config/database.yml`: configures the database. See [[this page|Mconf-Web-Setup-Conf#Configuring_the_database_(_database.yml_)]] for more details about this file.
-  * `config/setup_conf.yml` contains the basic configuration data that will be used during the database setup and when the application is initialized. See [[this page|Mconf-Web-Setup-Conf#Configuring_the_application_(_setup_conf.yml_)]] for more details about this file.
+  * `config/database.yml`: configures the database. See [[this page|Mconf-Web-Configuration-Files#configuring-the-database-databaseyml]] for more details about this file.
+  * `config/setup_conf.yml` contains the basic configuration data that will be used during the database setup and when the application is initialized. See [[this page|Mconf-Web-Configuration-Files#configuring-the-application-setup_confyml]] for more details about this file.
   * `config/deploy/conf.yml` configurations for deployment with Capistrano.
 
 * Setup the database. It will drop and recreate your _development_ database, create basic data (<b>you need</b> this data to run the application) and populate the db with test data.
@@ -78,6 +78,6 @@ Proceed to [[this page|Mconf-Web-Development-Tips]].
 
 ## Configuring the website
 
-Mconf-Web stores all its configurations in a database and provides a **management interface** in the website where the admin user can edit most of these configurations. See [[this page|Mconf-Web-Configuring]] for more details.
+Mconf-Web stores all its configurations in a database and provides a **management interface** in the website where the admin user can edit most of these configurations. See [[this page|Mconf-Web-Configuring-the-Website]] for more details.
 
-Also, the configurations that can be edited in the management interface can also be configured using the file `config/setup_conf.yml`. See [[this page|Mconf-Web-Setup-Conf]] for more details on how it works.
+Also, the configurations that can be edited in the management interface can also be configured using the file `config/setup_conf.yml`. See [[this page|Mconf-Web-Configuration-Files]] for more details on how it works.
