@@ -8,7 +8,7 @@ Planned features:
 
 See also:
 
-* [Issues for this release](http://dev.mconf.org/redmine/versions/1).
+* [Issues for this release](http://dev.mconf.org/redmine/versions/20).
 
 ## Stable Versions
 
@@ -57,11 +57,13 @@ Update notes:
     * `rvm_trust_rvmrcs_flag=1`
   * For more information check `whenever`'s [readme file](https://github.com/javan/whenever/blob/master/README.md).
 * The `delayed_job` configuration file for `God` was updated. New file [here](https://github.com/mconf/mconf-web/blob/v0.6/config/god/delayed_job.god). In a deployment server this file is at `/etc/god/conf.d/delayed_job.god`
-* `God` updated to version 0.12.1 and `Passenger` to version 3.0.11. To update see [[this page|Mconf-Web-Deployment-Install-Passenger]] and [[this page|Mconf-Web-Deployment-Install-God].]
+* `God` updated to version 0.12.1 and `Passenger` to version 3.0.11. To update see [[this page|Mconf-Web-Deployment-Install-Passenger]] and [[this page|Mconf-Web-Deployment-Install-God]].
 
 See also:
 
+* [Issues for this release](http://dev.mconf.org/redmine/versions/21).
 * [Source code changes](https://github.com/mconf/mconf-web/compare/v0.5...v0.6).
+
 
 ### Release 0.5
 
@@ -76,7 +78,9 @@ Released: Nov 1st, 2011.
 
 See also:
 
+* [Issues for this release](http://dev.mconf.org/redmine/versions/22).
 * [Source code changes](https://github.com/mconf/mconf-web/compare/v0.4.1...v0.5).
+
 
 ### Release 0.4
 
@@ -86,21 +90,30 @@ Released: Oct 7th, 2011.
 * Layout changes in the homepage: focusing the spaces, now in the center.
 * Layout fixes for Internet Explorer.
 * Admin users can set other users as admins (Issue 165).
-* `mconf-web-conf` version 0.3 with several changes: RVM is installed as multi-user and capistrano is not required anymore. <font color=red>(1) </font>
-* Using [god](http://god.rubyforge.org/) to monitor processes (only delayed_job currently). <font color=red>(2) </font>
+* `mconf-web-conf` version 0.3 with several changes: RVM is installed as multi-user and capistrano is not required anymore. (1)
+* Using [god](http://god.rubyforge.org/) to monitor processes (only delayed_job currently). (2)
 * Several other bug fixes.
 
 Update notes:
 
-* Due to the changes in <font color=red>(1) </font> and <font color=red>(2) </font>, you'll need to do some additional configuration in your server to migrate to this version. You can see all the necessary steps in [[this wiki page|Mconf-Web-Deployment-Manual]] (search for RVM and god). If you have additional questions contact us in our mailing list.
+* Due to the changes in (1) and (2), you'll need to do some additional configuration in your server to migrate to this version. You can see all the necessary steps in [[this wiki page|Mconf-Web-Deployment-Manual]] (search for RVM and god). If you have additional questions contact us in our mailing list.
 
-*Release 0.4.1* (Oct 18th, 2011):
+See also:
+
+* [Issues for this release](http://dev.mconf.org/redmine/versions/23).
+* [Source code changes](https://github.com/mconf/mconf-web/compare/v0.3...v0.4).
+
+#### Release 0.4.1:
+
+Released: Oct 18th, 2011.
 
 * Small adjustments in the installation scripts.
 
 See also:
 
-* [Source code changes](https://github.com/mconf/mconf-web/compare/v0.3...v0.4.1).
+* [Issues for this release](http://dev.mconf.org/redmine/versions/24).
+* [Source code changes](https://github.com/mconf/mconf-web/compare/v0.4...v0.4.1).
+
 
 ### Release 0.3
 
@@ -117,6 +130,7 @@ Released: Sept 5th, 2011.
 
 See also:
 
+* [Issues for this release](http://dev.mconf.org/redmine/versions/25).
 * [Source code changes](https://github.com/mconf/mconf-web/compare/v0.2...v0.3).
 
 ### Release 0.2
@@ -132,6 +146,7 @@ Released: Jul 25th, 2011.
 
 See also:
 
+* [Issues for this release](http://dev.mconf.org/redmine/versions/26).
 * [Source code changes](https://github.com/mconf/mconf-web/compare/v0.1...v0.2).
 
 ### Release 0.1
@@ -148,6 +163,7 @@ Released: Jun 1st, 2011.
 
 See also:
 
+* [Issues for this release](http://dev.mconf.org/redmine/versions/27).
 * [Source code changes](https://github.com/mconf/mconf-web/compare/ging:master...mconf:v0.1).
 
 
@@ -160,3 +176,7 @@ Planned for: ?
 Planned features:
 
 * An internal chat system (similar to how Gtalk works inside Gmail). This will allow users to chat inside Mconf-Web and easily invite people to conferences. In the future possibly a desktop client might also be implemented to interact with the chat inside Mconf-Web.
+
+See also:
+
+* [Issues for this release](http://dev.mconf.org/redmine/versions/1).
