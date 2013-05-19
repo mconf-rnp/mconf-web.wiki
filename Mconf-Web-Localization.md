@@ -1,9 +1,8 @@
 We use Gengo (http://gengo.com/) to translate Mconf-Web to other languages. If you want to collaborate follow these simple steps:
 
-* Create an account at http://gengo.com/
-* Send us an email to `support@mconf.org` with:
-  * Your email address used in Gengo;
-  * The language you wish to translate Mconf-Web to (it can be a new language that doesn't exist in Mconf-Web yet).
+* Create an account at: http://gengo.com/
+* Access Mconf-Web's page and click in "request access": http://gengo.com/string/p/mconf-web-1/
+  * Include in the message the language you wish to translate Mconf-Web to (it can be a new language that doesn't exist in Mconf-Web yet).
 
 We will then authorize your user to translate Mconf-Web to this language. Periodically we will download the files from Gengo and update Mconf-Web with them.
 
