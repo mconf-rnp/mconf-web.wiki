@@ -42,23 +42,13 @@ sudo a2enmod shib2
 
 ### Configuration
 
-We need to configure our site in Apache to use Shibboleth when a user accesses the path `/secure`. To do that, add the following lines to the bottom `/etc/apache2/sites-available/mconf-web-ssl` file, just before the closing `</VirtualHost>` tag:
-
-```
-  <Location /secure>
-    AuthType shibboleth
-    ShibRequireSession On
-    require valid-user
-    Order allow,deny
-    allow from all
-  </Location>
-```
+We need to configure our site in Apache to trigger the Shibboleth authentication when a user accesses the path `/secure`. To do that, add the contents of the [**this file**](https://github.com/mconf/mconf-web/blob/master/config/webserver/apache2_shibboleth.example) to the bottom of your `/etc/apache2/sites-available/mconf-web-ssl`, just before the closing `</VirtualHost>` tag.
 
 Then we configure how the Shibboleth module will communicate with the identity provider. **This step will probably be different for other federations!** We will create 3 files (if they already exist, replace their contents):
 
-* `/etc/shibboleth/shibboleth2.xml` with the contents from *step 8* in [this guide](http://wiki.rnp.br/pages/viewpage.action?pageId=41616305).
-* `/etc/shibboleth/attribute-map.xml` with the contents from *step 9* in [this guide](http://wiki.rnp.br/pages/viewpage.action?pageId=41616305).
-* `/etc/shibboleth/attribute-policy.xml` with the contents from *step 10* in [this guide](http://wiki.rnp.br/pages/viewpage.action?pageId=41616305).
+* `/etc/shibboleth/shibboleth2.xml` with the contents from **step 8** in [this guide](http://wiki.rnp.br/pages/viewpage.action?pageId=41616305).
+* `/etc/shibboleth/attribute-map.xml` with the contents from **step 9** in [this guide](http://wiki.rnp.br/pages/viewpage.action?pageId=41616305).
+* `/etc/shibboleth/attribute-policy.xml` with the contents from **step 10** in [this guide](http://wiki.rnp.br/pages/viewpage.action?pageId=41616305).
 
 The last step is to create a metadata with information about your server. This metadata has to be added to the identity provider for your application to be able to access it.
 
@@ -80,6 +70,5 @@ Go to the [[management area|Mconf-Web-Configuring-the-Website#management-area]] 
 You can see in the picture below an example of how this fields can be configured.
 
 ![Shibboleth configurations in the user interface](https://lh6.googleusercontent.com/-yY5ZML_4PiA/UOct-3UPQ8I/AAAAAAAAAy8/h6NI44wKzyQ/s554/Mconf-Web-Shibboleth-Configs.pn "Shibboleth configurations in the user interface")
-
 
 
