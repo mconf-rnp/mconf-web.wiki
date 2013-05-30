@@ -31,22 +31,29 @@ Run `rspec --help` for more details.
 
 It is important to run `rspec` with `bundle exec` so that the tests will run using the correct gem environment .
 
-## Running only a few tests with tags
+## Running only a few tests
 
-When working on specific parts of the code you can save time by running only some tests pertinent to this part. Tag
-this tests like this:
+When working on specific parts of the code you can save time by running only some tests pertinent to this part. You can run an specific test or an specific block with:
 
 ```bash
-# tests for a controller method named "current"
-describe "#current", :current => true do
+bundle exec rspec -l 20 spec/models/user_spec.rb
+```
+
+This will run the test or block of tests at line 20 in `spec/models/user_spec.rb`.
+
+You can also use tags to identify tests and run just the tests that are tagged. For example:
+
+```bash
+# tests for a controller method named "admin"
+describe "#admin", :admin => true do
   ...
 end
 ```
 
-That way you can run only the tests inside this block with, for example:
+To run all tests tagged with `admin`, use:
 
 ```bash
-bundle exec rspec -t current spec/controllers/users_controller_spec.rb
+bundle exec rspec -t admin spec/
 ```
 
 ## Speeding up tests with Spork
