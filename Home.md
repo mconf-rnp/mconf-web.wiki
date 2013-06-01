@@ -1,54 +1,125 @@
-## Mconf-Web
+## Mconf-Web RNP
 
-Mconf-Web is the social network in the Mconf webconferencing system. It is (currently) a fork of VCC, and open source system that can be found [here](https://github.com/ging/vcc) (read more about it in the end of this page). There are tons of improvements made in Mconf-Web if compared to VCC, you can see some of these improvements below.
+Documentação para instalação do portal web da RNP.
 
-Mconf-web is a web application that connects to a Mconf-Live/BigBlueButton (works with both applications) server instance and allows the users to create and participate in webconferences. It provides functionalities that are (by design) not implemented in the core of Mconf-Live/BigBlueButton, such as:
+O código da aplicação está em `https://github.com/mconf-rnp/mconf-web`, que é uma versão customizada do original em `https://github.com/mconf/mconf-web`.
 
-* User authentication;
-* Permission control to access webconference rooms;
-* Follows a social network model (inherited from VCC) with spaces (communities) that have events;
-* Users have their own webconferences that they can share with other members or even invite non-members.
-* Each space also has a webconference room that its members can use to interact;
-* Events can be used to schedule webconferences inside a space.
+## Instalação
 
-## Try it!
+Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual), observando o seguinte:
 
-The instance of Mconf-Web used by Mconf is at: http://mconf.org/. This server is free for everyone to register and use to explore Mconf.
+* Na [seção 3](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#3-download-the-application), baixar a aplicação do endereço `git://github.com/mconf-rnp/mconf-web.git`.
+* Ainda na seção 3, no lugar de `git checkout v0.7`, utilizar o branch master: `git checkout rnp`.
 
+## Instalação e configuração shibboleth
 
-## Main differences between Mconf-Web and VCC
+1. Habilitar SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-SSL)
+2. Habilitar o Shibboleth no servidor: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth)
+  * Algumas configurações do Shibboleth devem ser adaptadas pra federação da RNP.
 
-The project supporting VCC has ended in the end of 2010, so it's development has been stopped since then. You can see the new directions VCC's team has taken at their [GitHub page](https://github.com/ging).
+## Configuração inicial
 
-VCC is developed in Ruby on Rails 2.3.4 and uses Isabel to perform webconfereces. The most important differences included by Mconf-Web are the use of **Rails 3** and the use of **BigBlueButton** as a replacement for Isabel. But there are several other differences that you can see by ourself trying Mconf-Web at http://mconf.org.
+Após instalar a aplicação, acessar o endereço `/login` da mesma (e.g. `http://mconf.rnp.br/admin`) e logar com o usuário admin padrão:
 
-## Integration with Mconf-Live/BigBlueButton
+* Username: `admin`
+* Senha: `admin`
 
-Mconf-Web will always support the latest version of Mconf-Live. As for BigBlueButton, it currently supports versions **0.7** and **0.8**.
+Após entrar com a conta `admin`, a senha deste usuário pode ser modificada acessando a página "account".
 
-The integration with Mconf-Live/BigBlueButton is based on two gems (that are also being developed in the Mconf project):
+Acessar a página de configuração da aplicação (mais detalhes [aqui](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Configuring-the-Website)) para configurar os campos abaixo. Alguns desses campos requerem que a aplicação seja reiniciada para serem aplicados. Para reiniciar a aplicação veja [esta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#restart).
 
-* **[bigbluebutton-api-ruby](https://github.com/mconf/bigbluebutton-api-ruby)**: A library to access Mconf-Live/BigBlueButton's API in Ruby applications. Developed on top of a gem called [bigbluebuttongem](http://code.google.com/p/bigbluebuttongem/) to be used in Mconf-Web.
+Configurações básicas:
 
-* **[bigbluebutton_rails](https://github.com/mconf/bigbluebutton_rails)**: An integration of BigBlueButton and Rails. It uses bigbluebutton-api-ruby to access BigBlueButton's API.
+* Application Domain: colocar o domínio atribuído ao site.
+* Language: `pt-br`
 
-## How to Start
+Para a autenticação Shibboleth:
 
-For developers:
+_<font color=red>TODO</font>: instruções shibboleth quando passar a ser utilizado_
 
-* [[Learn how to setup a development environment|Mconf-Web-Development]] (and then [[how to test the application|Mconf-Web-Testing]])
+Configurações do SMTP para utilizar uma **conta do Gmail** (normalmente a maneira mais fácil de testar o envio de emails inicialmente):
 
-To install Mconf-Web:
+* SMTP login: *--email e.g. rnp@gmail.com--*
+* SMTP password: *--senha--*
+* SMTP server: `smtp.gmail.com`
+* SMTP domain: `gmail.com`
+* SMTP port: `587`
+* Use TLS in SMTP: *--marcar--*
+* Auto start TLS in SMTP: *--marcar--*
+* SMTP authentication type: `plain`
+* SMTP sender: *--email e.g. rnp@gmail.com--*
 
-* [[Create a deployment server|Mconf-Web-Deployment]]
+Configurações do SMTP para utilizar um **servidor de emails da RNP**:
 
-More:
+* SMTP login: *--deixar em branco--*
+* SMTP password: *--deixar em branco--*
+* SMTP server: `smtpapp.rnp.br`
+* SMTP domain: `rnp.br`
+* SMTP port: *--deixar em branco--*
+* Use TLS in SMTP: *--não marcar--*
+* Auto start TLS in SMTP: *--não marcar--*
+* SMTP authentication type: *--deixar em branco--*
+* SMTP sender: *--email e.g. mconf-se@rnp.br--* (ou outro)
 
-* [[RoadMap|Mconf-Web-RoadMap]]
-* [[Want to translate Mconf-Web to another language?|Mconf-Web-Localization]]
+Na aba "BigBlueButton", haverá um servidor de web conferência já pré-cadastrado. Modifcar as configurações deste servidor para:
 
-## Global Plaza
+* Name: `Default Server`
+* URL: `http://mconf-lb.rnp.br/bigbluebutton/api`
+* Security Salt: *--consultar equipe--*
+* Version: `0.8`
+* String ID: `default-server`
 
-Global Plaza (also know as VCC - Virtual Conference Centre) is a project developed in Ruby on Rails to provide a virtual event service for the Internet. It uses the Isabel system to provide webconferencing.
+## Atualização de versão
 
-You can find the Global Plaza project running at: http://www.globalplaza.org/
+Atualizar a versão do software (baixar nova versão do branch `rnp`):
+
+```bash
+cd ~/mconf-web/current
+git pull
+git checkout rnp
+git pull origin rnp
+```
+
+Atualizar as dependências:
+
+```bash
+git submodule update
+bundle install --without=development test
+```
+
+Migrar o banco de dados:
+
+```bash
+bundle exec rake db:migrate RAILS_ENV=production
+```
+
+Atualizar a crontab:
+
+```bash
+bundle exec whenever --update-crontab mconf-web --set environment=production --roles db
+```
+
+Mais detalhes sobre as versões do portal estão abaixo. Para o Mconf-Web base, changelog e road map estão [neste link](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap).
+
+Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#restart).
+
+## Changelog
+
+(list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=))
+
+**31/05/2013**
+
+* #724: Fix error when sending webconference invitations to multiple emails.
+* #718: Rooms that belongs to disabled users or spaces cannot be accessed
+* #766: Fix bug causing errors when trying to update a space (name, description, logo, etc)
+* #731: When a user tried to accept and invitation to join a space he was asked to create a new account, now he can only login or create an account in the default registration page
+* #728: Fix huge horizontal scroll bar when uploading profile picture
+* #737: Minimum length for logins is now 1 char
+* #530: Add options to configure an external help page
+* #726: Mark the required fields in the registration
+* #725: Split "Register / Login" links at the top menu in two separate links
+* Updated translations
+
+**10/05/2013**
+
+* First version

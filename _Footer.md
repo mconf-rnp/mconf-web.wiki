@@ -1,3 +1,5 @@
-This is the technical documentation of Mconf-Web, a component of Mconf.
+This is the technical documentation of Mconf-Web for RNP.
 
-See more about the project and use for free at [mconf.org](http://mconf.org).
+You can access the full documentation of Mconf-Web [in this page](https://github.com/mconf/mconf-web/wiki).
+
+See more about Mconf at [mconf.org](http://mconf.org).
