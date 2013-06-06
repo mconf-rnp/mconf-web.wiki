@@ -109,18 +109,18 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 **06/06/2013**
 
-* [#812] Fix unclosed \<b\> tags in the user's home page
+* [#812] Fix unclosed \<b\> tags in the user's home page.
 * [#724] Fix error when sending webconference invitations to multiple emails.
-* [#718] Rooms that belongs to disabled users or spaces cannot be accessed
-* [#766] Fix bug causing errors when trying to update a space (name, description, logo, etc)
-* [#731] When a user tried to accept and invitation to join a space he was asked to create a new account, now he can only login or create an account in the default registration page
-* [#728] Fix huge horizontal scroll bar when uploading profile picture
-* [#737] Minimum length for logins is now 1 char
-* [#530] Add options to configure an external help page
-* [#726] Mark the required fields in the registration
-* [#725] Split "Register / Login" links at the top menu in two separate links
-* Updated translations
+* [#718] Rooms that belongs to disabled users or spaces cannot be accessed.
+* [#766] Fix bug causing errors when trying to update a space (name, description, logo, etc).
+* [#731] When a user tried to accept and invitation to join a space he was asked to create a new account, now he can only login or create an account in the default registration page.
+* [#728] Fix huge horizontal scroll bar when uploading profile picture.
+* [#737] Minimum length for user's login and room's param is now 1 char.
+* [#530] Add options to configure an external help page.
+* [#726] Mark the required fields in the registration.
+* [#725] Split "Register / Login" links at the top menu in two separate links.
+* Updated translations.
 
 **10/05/2013**
 
-* First version
+* First version.
