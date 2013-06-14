@@ -107,6 +107,17 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 (list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=))
 
+**_in development_**
+
+* [#817] When a user tries to access the page to send a join request to a space he's already a member of he is redirected to the space's home page.
+* [#829] Added a button to force meetings to be closed.
+* [#808] When an anonymous user access a space he sees a simple button to join the conference instead of a button with a dropdown menu as shown to logged users.
+* [#813] Fix errors when editing the name of a space.
+* [#822] When a private space is created the webconference room is also created as private.
+* [#774] Fix the tab webconference of public spaces requiring authentication for anonymous users.
+* [#727] Replaced `simple_captcha` with `reCaptcha` in the registration form.
+  * **Important:** Requires a reCaptcha key to be generated for you domain on http://www.google.com/recaptcha/whyrecaptcha (Click in "Sign up Now!") and configured in the management page of Mconf-Web, otherwise the registration form will have no captcha validation.
+
 **06/06/2013**
 
 * [#812] Fix unclosed \<b\> tags in the user's home page.
