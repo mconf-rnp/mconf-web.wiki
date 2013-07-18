@@ -107,6 +107,20 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 (list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=))
 
+**18/07/2013**
+
+* [#807] Added information about Mconf-Mobile in the "join from mobile" page.
+* [#756] Use the correct locale to display success message when changing languages.
+* [#630] Mark private messages as read when user clicks to read them.
+* [#859] Fix missing translation when the list of attachments is empty.
+* [#854] Fix wrong tags in the list of attachments when seeing the page as an anonymous user.
+* [#815] Redirect to the page to ask permission to join a space when trying to access a private space you're not a member of.
+* [#816] All links in the list of spaces now point to the space's home (not to the page to ask to join the space).
+* [#809] Block invited users from creating a conference when accessing it using the moderator password.
+* [#865] The page with the list of recordings of a private space is now only available to members of the space.
+* [#763] Fix wrong error messages when a private message fails to be sent.
+* [#820] The role "invited" in spaces is now functional and explained in the interface.
+
 **21/06/2013**
 
 * [#789] New pages to join the conference when invited, to make clear the separation between user login and user access to a room (that doesn't necessarily require a login but might require an access code).
