@@ -9,7 +9,8 @@ O código da aplicação está em `https://github.com/mconf-rnp/mconf-web`, que 
 Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual), observando o seguinte:
 
 * Na [seção 3](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual#3-download-the-application), baixar a aplicação do endereço `git://github.com/mconf-rnp/mconf-web.git`.
-* Ainda na seção 3, no lugar de `git checkout v0.7`, utilizar o branch master: `git checkout rnp`.
+* Ainda na seção 3, no lugar de `git checkout v0.7`, utilizar o comando: `git checkout production`.
+  * Nota: a última versão deste portal estará sempre no branch `production`!
 
 ## Instalação e configuração shibboleth
 
@@ -87,9 +88,9 @@ Atualizar a versão do software (baixar nova versão do branch `rnp`):
 
 ```bash
 cd ~/mconf-web/current
-git pull
-git checkout rnp
-git pull origin rnp
+git fetch origin
+git checkout production
+git pull origin production
 ```
 
 Atualizar as dependências:
