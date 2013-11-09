@@ -1,4 +1,4 @@
-## Mconf-Web RNP
+<font color=blue>Nota: Veja as instruções para a nova versão do portal [[neste link|Home-v2]].</font>
 
 Documentação para instalação do portal web da RNP.
 
