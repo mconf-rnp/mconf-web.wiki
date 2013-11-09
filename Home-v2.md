@@ -31,8 +31,9 @@ Acessar a página de configuração da aplicação (mais detalhes [aqui](https:/
 
 Configurações básicas:
 
-* Application Domain: colocar o domínio atribuído ao site.
+* Application Domain: colocar o domínio atribuído ao site, e.g. `mconf.rnp.br`
 * Language: `pt-br`
+* Requerer que administradores aceitem novas contas: *--marcar--*
 
 Para a autenticação Shibboleth:
 
