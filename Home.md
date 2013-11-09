@@ -62,18 +62,6 @@ Configurações do SMTP para utilizar um **servidor de emails da RNP**:
 * SMTP authentication type: *--deixar em branco--*
 * SMTP sender: *--email e.g. mconf-se@rnp.br--* (ou outro)
 
-Configurações do LDAP (_<font color=red>nota: informações temporárias apenas para a versão nova do portal, ainda não em produção</font>_):
-
-* LDAP: Enable authentication: *--marcar--*
-* LDAP: Server IP or domain: `200.143.193.85`.
-* LDAP: Server port: `636`
-* LDAP: Full DN for the user: `uid=app.ufrgs.w,ou=APLICACOES,dc=homolog,dc=rnp`
-* LDAP: User password: *--consultar admin--*
-* LDAP: Full DN for UsersTreebase: `ou=UFRGS,ou=RNP,dc=homolog,dc=rnp`
-* LDAP: Field to obtain the username: `uid`
-* LDAP: Field to obtain the user's email: `mail`
-* LDAP: Field to obtain the user's full name: `cn`
-
 Na aba "BigBlueButton", haverá um servidor de web conferência já pré-cadastrado. Modifcar as configurações deste servidor para:
 
 * Name: `Default Server`
