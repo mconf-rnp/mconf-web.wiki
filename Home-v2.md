@@ -119,7 +119,15 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 ## Changelog
 
-(list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [6902186802](https://github.com/mconf-rnp/mconf-web/commit/69021868024abc22ed9212d470f2f74e3279fb71))
+(list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [5133b7e7b](https://github.com/mconf-rnp/mconf-web/commit/5133b7e7bdb2d39a0e5d68f2f57132dbe6f249c8))
+
+**xx/xx/2013**
+
+**Nota:** Nova versão do portal web. A lista de mudanças na versão nova do portal e do que ainda está em desenvolvimento está [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap#current-development-release-20). Abaixo está a lista de coisas que são específicas para o portal da RNP, incluídas sobre as mudanças do portal base:
+
+* [Overall list of changes for Mconf-Web](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap#current-development-release-20)
+* [#951, #952, #954, #950] Organized the users inside the application by institution. The user has to pick an institution when he is registering his account from a list of institutions that is controlled by the administrators. Spaces will belong to the institution of the user that created the space. Users can also be made administrators of an institution, with permissions to: edit the users in the institution, edit the spaces that belong to the institution and accept new registrations for users that selected his institution.
+
 
 **11/09/2013**
 
