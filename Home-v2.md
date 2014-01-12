@@ -85,7 +85,7 @@ Na aba "BigBlueButton", haverá um servidor de web conferência já pré-cadastr
 
 ## Atualização de versão
 
-Atualizar a versão do software (baixar nova versão do branch `production`):
+Atualizar a versão do software (baixar nova versão do branch `branch-v2`):
 
 ```bash
 cd ~/mconf-web/current
