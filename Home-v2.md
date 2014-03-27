@@ -119,7 +119,17 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 ## Changelog
 
-(list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [f18d678627](https://github.com/mconf-rnp/mconf-web/commit/f18d678627c1e1d6ba3fffddc58d83d686d74469))
+(list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [7eb4067959](https://github.com/mconf-rnp/mconf-web/commit/7eb4067959e472c12727f181700750d207ce6b2a))
+
+
+**27/03/2014**
+
+- [#1053] Reviewed all locales to match the translation to `pt-br` with the original `en` files.
+- Fix time zone being always set to UTC when a new user registered. Now it is not set, then it will use the website's time zone until the user selects his own time zone.
+- If a user is disabled and leaves a space that's left without any admin, disable the space.
+- Now users can set a welcome message in all web conference rooms. Sets by default the default message, and allow the user to change it if desired.
+- Improved the way the application prevents users from recording sessions if they are not allowed to (see c66a9a4).
+- Fixed bug on user's home for institution admins.
 
 
 **06/03/2014**
