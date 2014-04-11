@@ -14,9 +14,20 @@ Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](htt
 
 ## Instalação e configuração shibboleth
 
-1. Habilitar SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-SSL)
-2. Habilitar o Shibboleth no servidor: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth)
-  * Algumas configurações do Shibboleth devem ser adaptadas pra federação da RNP.
+1. Habilitar SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-SSL).
+2. Habilitar o Shibboleth no servidor: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth).
+
+Algumas configurações do Shibboleth devem ser adaptadas pra federação da RNP.
+
+Uma das coisas, é restringir o acesso para algumas instituições. Edite o arquivo `/etc/shibboleth/attribute-policy.xml` e adicione o seguinte bloco dentro da tag `afp:AttributeFilterPolicy`, logo acima da tag `<afp:AttributeRule attributeID="*">`:
+
+```xml
+<afp:AttributeRule attributeID="Shib-eduPerson-eduPersonPrincipalName">
+    <afp:PermitValueRule xsi:type="AttributeScopeRegex" regex="^rnp\.br$" />
+</afp:AttributeRule>
+```
+
+Veja mais abaixo o que deve ser configurado no portal para o Shibboleth funcionar.
 
 ## Configuração inicial
 
@@ -36,8 +47,6 @@ Configurações básicas:
 * Requerer que administradores aceitem novas contas: *--marcar--*
 
 Para a autenticação Shibboleth:
-
-_<font color=red>TODO</font>: instruções shibboleth_
 
 Configurações do SMTP para utilizar uma **conta do Gmail** (normalmente a maneira mais fácil de testar o envio de emails inicialmente):
 
@@ -62,6 +71,14 @@ Configurações do SMTP para utilizar um **servidor de emails da RNP**:
 * Auto start TLS in SMTP: *--não marcar--*
 * SMTP authentication type: *--deixar em branco--*
 * SMTP sender: *--email e.g. mconf-se@rnp.br--* (ou outro)
+
+Configurações do Shibboleth:
+
+* Enable Shibboleth: *--marcar--*
+* Shibboleth field for email: `inetOrgPerson-mail`
+* Shibboleth field for name: `inetOrgPerson-cn`
+* Shibboleth field for principal name: `Shib-eduPerson-eduPersonPrincipalName`
+* Shibboleth field for login: *--deixar em branco--*
 
 Configurações do LDAP (_nota: informações temporárias utilizadas em desenvolvimento, ainda não em produção_):
 
