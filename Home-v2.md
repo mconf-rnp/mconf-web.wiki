@@ -139,6 +139,28 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 (list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [7eb4067959](https://github.com/mconf-rnp/mconf-web/commit/7eb4067959e472c12727f181700750d207ce6b2a))
 
 
+16/04/2014
+
+* [#1153] Allow admins to remove spaces completely, not only disable them.
+* Added a "copy and paste" button to user's web conference rooms, to make it easier to copy the room's URL.
+* Fix count for spaces in manage/spaces (wasn't considering disabled spaces).
+* Better page when a user logs out of a conference. Now with a countdown to automatically close the window.
+* Fix setting the record flag when a web conference is started. Was setting it always as `false`.
+* Fix time zones for events, now consistent when editing and seeing an event.
+* Improved the calendar to pick dates and times for events.
+
+12/04/2014
+
+* [#1188] Allow admins to remove the institution of a space/user.
+* Fix search of events for users that are non-admins.
+* [#1159] Improved the listing of events: now the number of events is consistent across all filters; the filters now always start on the first page.
+* When a user clicks to register on an event, if the user is signed in, it will automatically register the user without asking for an email.
+* Updating more missing translations for pt-br
+* [#1215] Fix update of recordings. Recordings were not being fetched from the infrastructure due to a few bugs.
+* [#1129] Added option to disable user registration. Users are then only able to login (with any method available, including local authentication, shibboleth or LDAP).
+* Improved the visual of lists of events to be cleaner and with a bit more focus on the events' name.
+
+
 **27/03/2014**
 
 - [#1053] Reviewed all locales to match the translation to `pt-br` with the original `en` files.
