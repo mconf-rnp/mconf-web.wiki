@@ -1,5 +1,3 @@
-<font color=blue>Nota: Estas instruções são válidas para a nova versão do portal, ainda não em produção.</font>
-
 Documentação para instalação do portal web da RNP.
 
 O código da aplicação está em `https://github.com/mconf-rnp/mconf-web/tree/branch-v2`, que é uma versão customizada do original em `https://github.com/mconf/mconf-web/tree/branch-v2`.
