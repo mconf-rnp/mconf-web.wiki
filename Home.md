@@ -72,11 +72,17 @@ Configurações do SMTP para utilizar um **servidor de emails da RNP**:
 
 Configurações do Shibboleth:
 
-* Enable Shibboleth: *--marcar--*
-* Shibboleth field for email: `inetOrgPerson-mail`
-* Shibboleth field for name: `inetOrgPerson-cn`
-* Shibboleth field for principal name: `Shib-eduPerson-eduPersonPrincipalName`
-* Shibboleth field for login: *--deixar em branco--*
+* Shibboleth: Enable: *--marcar--*
+* Shibboleth: Field for email: `inetOrgPerson-mail`
+* Shibboleth: Field for name: `inetOrgPerson-cn`
+* Shibboleth: Field for principal name: `Shib-eduPerson-eduPersonPrincipalName`
+* Shibboleth: Field for login: *--deixar em branco--*
+* Shibboleth: Environment variables:
+
+    ```
+    inetOrgPerson-.*
+    shib-.*
+    ```
 
 Configurações do LDAP (_nota: informações temporárias utilizadas em desenvolvimento, ainda não em produção_):
 
