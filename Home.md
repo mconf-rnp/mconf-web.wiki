@@ -142,6 +142,17 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 (list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [10a6ed8476](https://github.com/mconf-rnp/mconf-web/commit/10a6ed8476bf5f421784b611d56f3f549f44f3eb))
 
+??/06/2014
+
+* [#1225] Fix the number of users and spaces in management lists shown to institutional admins
+* [#1079] Automatically set a user's institution when signing in via CAFe
+* [#1239] Block shibboleth users from institutions that are not registered in the portal yet
+* [#1231] Fix redirections when signing in from a few pages where it was redirecting to the wrong page
+* [#1226] Consistent time zones for events
+* [#1148] Improved permissions when joining web conferences in spaces: 1) only administrators of a space and the person that started the web conference will be moderators; 2) all members of a space can start a web conference in the space; 3) only administrators and the person that started the web conference can stop a web conference in the space.
+* Fix bugs when users tried to join a space
+* Better inputs to select dates and times in events and web conference invitations: now it uses a javascript component to select a date and simple `<select>` tags to select a time.
+
 15/05/2014
 
 * [#1250] Fix user/space losing institution on save
