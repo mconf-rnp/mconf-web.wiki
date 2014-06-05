@@ -150,6 +150,7 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 * [#1231] Fix redirections when signing in from a few pages where it was redirecting to the wrong page
 * [#1226] Consistent time zones for events
 * [#1148] Improved permissions when joining web conferences in spaces: 1) only administrators of a space and the person that started the web conference will be moderators; 2) all members of a space can start a web conference in the space; 3) only administrators and the person that started the web conference can stop a web conference in the space.
+* [#1257] New filter to restrict users that can login via LDAP
 * Fix bugs when users tried to join a space
 * Better inputs to select dates and times in events and web conference invitations: now it uses a javascript component to select a date and simple `<select>` tags to select a time.
 
