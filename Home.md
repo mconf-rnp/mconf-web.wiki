@@ -142,7 +142,7 @@ Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.c
 
 (list of issues [here](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [here](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=). Last revision considered: [c8b11bed74](https://github.com/mconf-rnp/mconf-web/commit/c8b11bed74cfcb0a7a06403c16d8c13a0cac07db))
 
-??/06/2014
+06/06/2014
 
 * [#1225] Fix the number of users and spaces in management lists shown to institutional admins
 * [#1079] Automatically set a user's institution when signing in via CAFe
