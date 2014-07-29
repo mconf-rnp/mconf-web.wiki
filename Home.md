@@ -17,13 +17,28 @@ Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](htt
 
 Algumas configurações do Shibboleth devem ser adaptadas pra federação da RNP.
 
-Uma das coisas, é restringir o acesso para algumas instituições. Edite o arquivo `/etc/shibboleth/attribute-policy.xml` e adicione o seguinte bloco dentro da tag `afp:AttributeFilterPolicy`, logo acima da tag `<afp:AttributeRule attributeID="*">`:
+1. Restringir o acesso para algumas instituições. Edite o arquivo `/etc/shibboleth/attribute-policy.xml` e adicione o seguinte bloco dentro da tag `afp:AttributeFilterPolicy`, logo acima da tag `<afp:AttributeRule attributeID="*">`:
 
-```xml
+    ```xml
 <afp:AttributeRule attributeID="Shib-eduPerson-eduPersonPrincipalName">
     <afp:PermitValueRule xsi:type="AttributeScopeRegex" regex="^rnp\.br$" />
 </afp:AttributeRule>
-```
+    ```
+
+2. Gerar um novo certificado pro Shibboleth:
+
+    ```bash
+sudo shib-keygen -y 3 -h mconf.rnp.br -e https://mconf.rnp.br/shibboleth
+    ```
+
+    Isso irá gerar os arquivos `/etc/shibboleth/sp-cert.pem` e `/etc/shibboleth/sp-key.pem`. Em seguida, adicione a seguinte tag aninhada dentro da tag `<MetadataProvider>`:
+
+    ```xml
+<CredentialResolver type="File" key="sp-key.pem" certificate="sp-cert.pem"/>
+    ```
+
+
+
 
 Veja mais abaixo o que deve ser configurado no portal para o Shibboleth funcionar.
 
