@@ -31,16 +31,15 @@ Algumas configurações do Shibboleth devem ser adaptadas pra federação da RNP
 sudo shib-keygen -y 3 -h mconf.rnp.br -e https://mconf.rnp.br/shibboleth
     ```
 
-    Isso irá gerar os arquivos `/etc/shibboleth/sp-cert.pem` e `/etc/shibboleth/sp-key.pem`. Em seguida, adicione a seguinte tag aninhada dentro da tag `<MetadataProvider>`:
+    Isso irá gerar os arquivos `/etc/shibboleth/sp-cert.pem` e `/etc/shibboleth/sp-key.pem`. Em seguida, edite a seguinte tag no arquivo `/etc/shibboleth/shibboleth2.xml`:
 
     ```xml
 <CredentialResolver type="File" key="sp-key.pem" certificate="sp-cert.pem"/>
     ```
+3. No arquivo `/etc/shibboleth/shibboleth2.xml`, modifique a propriedade `backingFilePath` da tag `MetadataProvider` para `cafe-metadata.xml` (sem o path `/etc/shibboleth/` que costuma ter).
 
 
-
-
-Veja mais abaixo o que deve ser configurado no portal para o Shibboleth funcionar.
+Veja mais abaixo as configurações que deve feitas no portal para o Shibboleth.
 
 ## Configuração inicial
 
