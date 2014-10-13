@@ -2,7 +2,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 Última revisão considerada: [7b414f6b21](https://github.com/mconf-rnp/mconf-web/commit/7b414f6b210fb43d0d2ff4c5012ff32f3ea0ed22)
 
-13/10/2014
+### 13/10/2014
 
 * [#1062] Show temporary page for users not yet approved. Works for users registered locally or created via Shibboleth or LDAP.
 * [#1186, #1356] Send and email to global or institutional admins when a user registers. Also notify the users when an administrator approves their account.
@@ -14,7 +14,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * Update BigbluebuttonRails, now using `resque-scheduler` instead of whenever/cron.
 * Fix images not being shown in production (use of the helper `image-url` in css and js files).
 
-19/09/2014
+### 19/09/2014
 
 * [#1312] Prevent users that had their account disabled from signing in via shibboleth.
 * [#1322] Better registration confirmation email: when an admin needs to confirm the account, send the email to the user saying that the account was created but needs approval; when admins don't need to approve accounts, send the default confirmation email, with the confirmation link.
