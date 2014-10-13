@@ -1,6 +1,18 @@
 Changelog para a versão atualmente em homologação. Inclui apenas as diferenças entre a versão em produção e a versão em homologação, que é normalmente mais atual. Para o changelog completo ver [[versão em produção|Changelog:-versão-em-produção]].
 
-Última revisão considerada: [98e71200f](https://github.com/mconf-rnp/mconf-web/commit/98e71200fcdfe75b1e784b39f1e6f27e67cea94f)
+Última revisão considerada: [7b414f6b21](https://github.com/mconf-rnp/mconf-web/commit/7b414f6b210fb43d0d2ff4c5012ff32f3ea0ed22)
+
+13/10/2014
+
+* [#1062] Show temporary page for users not yet approved. Works for users registered locally or created via Shibboleth or LDAP.
+* [#1186, #1356] Send and email to global or institutional admins when a user registers. Also notify the users when an administrator approves their account.
+* [#1309] Devise's mails and error messages now using the correct locale (priority: user's locale, site's locale, default locale).
+* [#1374] Fix unresponsive js in the form to invite people to conferences.
+* [#1376] Fix permissions for users in web conference rooms of spaces. All members were joining as moderators when some should join as attendees.
+* [#1365] Fix handling error when sending emails.
+* Update Apache configuration files for Apache 2.4, default in Ubuntu 14.04.
+* Update BigbluebuttonRails, now using `resque-scheduler` instead of whenever/cron.
+* Fix images not being shown in production (use of the helper `image-url` in css and js files).
 
 19/09/2014
 
