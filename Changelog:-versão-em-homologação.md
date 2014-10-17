@@ -7,18 +7,18 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * [#1383] Use multiple regexes as institution's identifiers. Examples:
   * To match only "rnp.br" and nothing else:
     ```
-rnp\\.br
+rnp\.br
     ```
 
   * To match "rnp.br" or any other subdomain of it, including "test.rnp.br" and "lab.mconf.rnp.br":
     ```
-(.*\\.)?rnp\\.br
+(.*\.)?rnp\.br
     ```
 
   * To match both "rnp.br" and "test.rnp.br" and nothing else:
     ```
-rnp\\.br
-test\\.rnp\\.br
+rnp\.br
+test\.rnp\.br
     ```
 
 * [#1379] Improve the identifiers suggested when creating a new user or space so that they are always valid. Also improved the hint in the identifier input to describe the characters that are supported.
