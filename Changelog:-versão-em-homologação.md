@@ -1,8 +1,8 @@
 Changelog para a versão atualmente em homologação. Inclui apenas as diferenças entre a versão em produção e a versão em homologação, que é normalmente mais atual. Para o changelog completo ver [[versão em produção|Changelog:-versão-em-produção]].
 
-Última revisão considerada: [7b414f6b21](https://github.com/mconf-rnp/mconf-web/commit/7b414f6b210fb43d0d2ff4c5012ff32f3ea0ed22)
+Última revisão considerada: [e1c9ad6a0c](https://github.com/mconf-rnp/mconf-web/commit/e1c9ad6a0ced4a775d45dd91f7c68235764cd3d5)
 
-### Próxima atualização
+### 17/10/2014
 
 * [#1383] Use multiple regexes as institution's identifiers. Examples:
   * To match only "rnp.br" and nothing else:
