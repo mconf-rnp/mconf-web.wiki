@@ -21,6 +21,8 @@ rnp\.br
 test\.rnp\.br
     ```
 
+  * A good place to test regexes and what they match: http://rubular.com/. Mconf-Web puts the regex in between a start of line (`^`)  and end of line (`$`), so set the regexes in this site as `^rnp\.br$`, for example.
+
 * [#1379] Improve the identifiers suggested when creating a new user or space so that they are always valid. Also improved the hint in the identifier input to describe the characters that are supported.
 * [#1385] Allow admins to limit the maximum number of users in a meeting. Works by setting the `max_participants` attribute of a room. (It's a soft limit: there's a small amount of time from the start of a join until Mconf-Web is able to detect that the user actually joined using the web conference server's API; if multiple users join at the same time, the limit might not be enforced.)
 
