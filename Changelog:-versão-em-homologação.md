@@ -2,6 +2,28 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 Última revisão considerada: [7b414f6b21](https://github.com/mconf-rnp/mconf-web/commit/7b414f6b210fb43d0d2ff4c5012ff32f3ea0ed22)
 
+### Próxima atualização
+
+* [#1383] Use multiple regexes as institution's identifiers. Examples:
+  * To match only "rnp.br" and nothing else:
+    ```
+rnp\\.br
+    ```
+
+  * To match "rnp.br" or any other subdomain of it, including "test.rnp.br" and "lab.mconf.rnp.br":
+    ```
+(.*\\.)?rnp\\.br
+    ```
+
+  * To match both "rnp.br" and "test.rnp.br" and nothing else:
+    ```
+rnp\\.br
+test\\.rnp\\.br
+    ```
+
+* [#1379] Improve the identifiers suggested when creating a new user or space so that they are always valid. Also improved the hint in the identifier input to describe the characters that are supported.
+* [#1385] Allow admins to limit the maximum number of users in a meeting. Works by setting the `max_participants` attribute of a room. (It's a soft limit: there's a small amount of time from the start of a join until Mconf-Web is able to detect that the user actually joined using the web conference server's API; if multiple users join at the same time, the limit might not be enforced.)
+
 ### 13/10/2014
 
 * [#1062] Show temporary page for users not yet approved. Works for users registered locally or created via Shibboleth or LDAP.
