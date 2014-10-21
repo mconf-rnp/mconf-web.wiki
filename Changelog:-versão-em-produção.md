@@ -1,9 +1,61 @@
 Changelog para a versão atualmente em produção.
 
 Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [aqui](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=).
-Última revisão considerada: [1658ffe357](https://github.com/mconf-rnp/mconf-web/commit/1658ffe3578f9ecef33449646688f5b286f4ff8c)
 
-06/06/2014
+Última revisão considerada: [e1c9ad6a0c](https://github.com/mconf-rnp/mconf-web/commit/e1c9ad6a0ced4a775d45dd91f7c68235764cd3d5)
+
+
+### 20/10/2014
+
+* [#1383] Use multiple regexes as institution's identifiers. Examples:
+  * To match only "rnp.br" and nothing else:
+    ```
+rnp\.br
+    ```
+
+  * To match "rnp.br" or any other subdomain of it, including "test.rnp.br" and "lab.mconf.rnp.br":
+    ```
+(.*\.)?rnp\.br
+    ```
+
+  * To match both "rnp.br" and "test.rnp.br" and nothing else:
+    ```
+rnp\.br
+test\.rnp\.br
+    ```
+
+  * A good place to test regexes and what they match: http://rubular.com/. Mconf-Web puts the regex in between a start of line (`^`)  and end of line (`$`), so set the regexes in this site as `^rnp\.br$`, for example.
+
+* [#1379] Improve the identifiers suggested when creating a new user or space so that they are always valid. Also improved the hint in the identifier input to describe the characters that are supported.
+* [#1385] Allow admins to limit the maximum number of users in a meeting. Works by setting the `max_participants` attribute of a room. (It's a soft limit: there's a small amount of time from the start of a join until Mconf-Web is able to detect that the user actually joined using the web conference server's API; if multiple users join at the same time, the limit might not be enforced.)
+
+### 13/10/2014
+
+* [#1062] Show temporary page for users not yet approved. Works for users registered locally or created via Shibboleth or LDAP.
+* [#1186, #1356] Send and email to global or institutional admins when a user registers. Also notify the users when an administrator approves their account.
+* [#1309] Devise's mails and error messages now using the correct locale (priority: user's locale, site's locale, default locale).
+* [#1374] Fix unresponsive js in the form to invite people to conferences.
+* [#1376] Fix permissions for users in web conference rooms of spaces. All members were joining as moderators when some should join as attendees.
+* [#1365] Fix handling error when sending emails.
+* Update Apache configuration files for Apache 2.4, default in Ubuntu 14.04.
+* Update BigbluebuttonRails, now using `resque-scheduler` instead of whenever/cron.
+* Fix images not being shown in production (use of the helper `image-url` in css and js files).
+
+### 19/09/2014
+
+* [#1312] Prevent users that had their account disabled from signing in via shibboleth.
+* [#1322] Better registration confirmation email: when an admin needs to confirm the account, send the email to the user saying that the account was created but needs approval; when admins don't need to approve accounts, send the default confirmation email, with the confirmation link.
+* [#722] API calls to `create` and `join` now use the parameter `createTime`, that prevents the join URLs from being captured and reused in future meetings.
+* [#1203] Better error pages (403, 404): show more information in some cases to try to help the user find what he was trying to find; cleaner and less "scary-red" pages.
+* [#1354] Fix confirmation dialogs after the migration to Rails 4.
+* Fixes on private messages after the migration to Rails 4.
+* Prevent admins from making themselves normal users.
+* Several small improvements in the webconf invitation email: better layout for the email, better time zones and internationalization, reviewed the strings.
+* Several new integration tests for the sign in via shibboleth.
+* Other smaller bug fixes.
+
+
+### 06/06/2014
 
 * [#1225] Fix the number of users and spaces in management lists shown to institutional admins
 * [#1079] Automatically set a user's institution when signing in via CAFe
@@ -15,12 +67,12 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 * Fix bugs when users tried to join a space
 * Better inputs to select dates and times in events and web conference invitations: now it uses a javascript component to select a date and simple `<select>` tags to select a time.
 
-15/05/2014
+### 15/05/2014
 
 * [#1250] Fix user/space losing institution on save
 * [#1107] Allow site admin to bypass user limit when approving users
 
-16/04/2014
+### 16/04/2014
 
 * [#1153] Allow admins to remove spaces completely, not only disable them.
 * Added a "copy and paste" button to user's web conference rooms, to make it easier to copy the room's URL.
@@ -30,7 +82,7 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 * Fix time zones for events, now consistent when editing and seeing an event.
 * Improved the calendar to pick dates and times for events.
 
-12/04/2014
+### 12/04/2014
 
 * [#1188] Allow admins to remove the institution of a space/user.
 * Fix search of events for users that are non-admins.
@@ -42,7 +94,7 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 * Improved the visual of lists of events to be cleaner and with a bit more focus on the events' name.
 
 
-**27/03/2014**
+### 27/03/2014
 
 - [#1053] Reviewed all locales to match the translation to `pt-br` with the original `en` files.
 - Fix time zone being always set to UTC when a new user registered. Now it is not set, then it will use the website's time zone until the user selects his own time zone.
@@ -52,7 +104,7 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 - Fixed bug on user's home for institution admins.
 
 
-**06/03/2014**
+### 06/03/2014
 
 - [#1179] Improved the modal to invite people to web conferences. The form now has new inputs: start date, end date, title. It's cleaner and easier to use. Several things were improved in the back-end. The emails now also contain an .ics file attached with information about the meeting.
 - [#1145] Links to recordings now open in a new page
@@ -75,7 +127,7 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 - [#1069] Allow administrators to edit the institution of spaces
 - Other smaller bug fixes and improvements in the translations.
 
-**29/11/2013**
+### 29/11/2013
 
 * [#950] Automatically suggest a list of institutions when the user is setting his institution.
 * [#954] Prevent errors when a user has no institution set.
@@ -90,7 +142,7 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 * Several visual improvements in the list of users, spaces and institutions in the management area.
 
 
-**14/11/2013**
+### 14/11/2013
 
 **Nota:** Primeira instalação da nova versão do portal web. A lista de mudanças na versão nova do portal e do que ainda está em desenvolvimento está [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap#current-development-release-20). Abaixo está a lista de coisas que são específicas para o portal da RNP, incluídas sobre as mudanças do portal base:
 
@@ -98,14 +150,14 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 * [#951, #952, #954, #950] Organized the users inside the application by institution. The user has to pick an institution when he is registering his account from a list of institutions that is controlled by the administrators. Spaces will belong to the institution of the user that created the space. Users can also be made administrators of an institution, with permissions to: edit the users in the institution, edit the spaces that belong to the institution and accept new registrations for users that selected his institution.
 
 
-**11/09/2013**
+### 11/09/2013
 
 * [#918] Fix wrong layout in the footer in some pages that prevented buttons from being clicked.
 * [#908] Fix permission error when a user tried to update all of his recordings (in `/home/recordings`).
 * [#972] Fix error on Shibboleth login for users that have accents in their name.
 * [#973] Fix wrong name attributed to users on login via Shibboleth.
 
-**18/07/2013**
+### 18/07/2013
 
 * [#807] Added information about Mconf-Mobile in the "join from mobile" page.
 * [#756] Use the correct locale to display success message when changing languages.
@@ -119,7 +171,7 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 * [#763] Fix wrong error messages when a private message fails to be sent.
 * [#820] The role "invited" in spaces is now functional and explained in the interface.
 
-**21/06/2013**
+### 21/06/2013
 
 * [#789] New pages to join the conference when invited, to make clear the separation between user login and user access to a room (that doesn't necessarily require a login but might require an access code).
 * [#814] Redirect the user to the pages he was in when logging in (works when clicking in the "login" link in the top bar).
@@ -134,7 +186,7 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 * [#727] Replaced `simple_captcha` with `reCaptcha` in the registration form.
   * **Important:** Requires a reCaptcha key to be generated for you domain on http://www.google.com/recaptcha/whyrecaptcha (Click in "Sign up Now!") and configured in the management page of Mconf-Web, otherwise the registration form will have no captcha validation.
 
-**06/06/2013**
+### 06/06/2013
 
 * [#812] Fix unclosed \<b\> tags in the user's home page.
 * [#724] Fix error when sending webconference invitations to multiple emails.
@@ -148,6 +200,6 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 * [#725] Split "Register / Login" links at the top menu in two separate links.
 * Updated translations.
 
-**10/05/2013**
+### 10/05/2013
 
 * First version.
