@@ -17,9 +17,6 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * Fix invalid method calls when there's an error signing in via LDAP.
 * Improve validation identifiers for users, spaces and rooms. Eliminates the possibility of conflicts between identifiers.
 * Reorganized and improved the workers, especially the ones to send join request notifications. Prevent join request notifications from not being sent because other notifications crashed. Also improved the text in the join request emails a bit.
-
-_Implementado mas não no ar_:
-
 * Fix 404 on vendored images in production. Includes a fix for noty's `close.png` generating a 500 error.
 * Improve creation of users when signing in via Shibboleth to prevent edge errors.
 * More focus on the federated authentication on the login page.
