@@ -2,7 +2,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 Última revisão considerada: [1d3cbaadc](https://github.com/mconf-rnp/mconf-web/commit/1d3cbaadc1962081d8d9a4cac3d71c29aafa228c)
 
-### 28/11/2014
+### ??/11/2014
 
 * [#1234] Make the email a read only field since it can't be edited.
 * [#1310] Fix bug: when a superuser tries to access a join request he received, he's redirected to the space. Includes several other internal improvements for join requests.
