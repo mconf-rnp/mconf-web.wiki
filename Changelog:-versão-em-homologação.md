@@ -16,7 +16,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * [#1391] Added timestamps to the log when in production.
 * [#1370] Send a notification email when a user registers via Shibboleth and LDAP.
 * [#1410] Allow global admins to set a user's password without having to enter the current password. Global admins will also be able to change their own password without entering the current password.
-* [#1409] Fix bug: error when a user successfully signs in but the LDAP server is down.
+* [#1409] Fix bug: error when a user successfully signs in via local authentication but the LDAP server is down.
 * [#1399] Fix bug: "(NoMethodError) "undefined method `fetch_is_running?' for nil:NilClass"".
 * [#1372] Fix bug: error when a disabled user tries to sign in via LDAP.
 * Disable SSL fallback on apache, protection against POODLE.
@@ -34,7 +34,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * Fix the rake task `bigbluebutton_rails:meetings:finish`.
 * Prevent XSS attack from javascript in several places (user search, space search, etc).
 * Fix invalid method calls when there's an error signing in via LDAP.
-* Improve validation identifiers for users, spaces and rooms. Eliminates the possibility of conflicts between identifiers.
+* Improve validation of identifiers for users, spaces and rooms. Eliminates the possibility of conflicts between identifiers.
 * Reorganized and improved the workers, especially the ones to send join request notifications. Prevent join request notifications from not being sent because other notifications crashed. Also improved the text in the join request emails a bit.
 * Fix 404 on vendored images in production. Includes a fix for noty's `close.png` generating a 500 error.
 * Improve creation of users when signing in via Shibboleth to prevent edge errors.
