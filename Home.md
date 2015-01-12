@@ -1,31 +1,23 @@
 Documentação para instalação do portal web da RNP.
 
-O código da aplicação está em `https://github.com/mconf-rnp/mconf-web/tree/branch-v2`, que é uma versão customizada do original em `https://github.com/mconf/mconf-web/tree/branch-v2`.
+O código da aplicação está em `https://github.com/mconf-rnp/mconf-web`, que é uma versão customizada do original em `https://github.com/mconf/mconf-web`.
 
 ## Instalação
 
-Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual-v2), observando o seguinte:
+Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment), observando o seguinte:
 
-* Na [seção 3](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual-v2#3-download-the-application), baixar a aplicação do endereço `git://github.com/mconf-rnp/mconf-web.git`.
-* Ainda na seção 3, no lugar de `git checkout v0.7`, utilizar o comando: `git checkout branch-v2`.
-  * Nota: a última versão deste portal estará sempre no branch `branch-v2`!
+* Na seção "[Download the application](https://github.com/mconf/mconf-web/wiki/Deployment#download-the-application)", baixar a aplicação do endereço `git://github.com/mconf-rnp/mconf-web.git`.
+* Ainda nessa, no `git checkout`, utilizar o comando: `git checkout production` para utilizar o branch `production`.
+  * Nota: para o portal de homologação, utilizar o branch `staging`.
 
 ## Instalação e configuração shibboleth
 
-1. Habilitar SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-SSL).
-2. Habilitar o Shibboleth no servidor: [ver manual](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Shibboleth).
+1. Habilitar SSL/HTTPS: [ver manual](https://github.com/mconf/mconf-web/wiki/SSL).
+2. Habilitar o Shibboleth no servidor: [ver manual](https://github.com/mconf/mconf-web/wiki/Shibboleth).
 
 Algumas configurações do Shibboleth devem ser adaptadas pra federação da RNP.
 
-1. Restringir o acesso para algumas instituições. Edite o arquivo `/etc/shibboleth/attribute-policy.xml` e adicione o seguinte bloco dentro da tag `afp:AttributeFilterPolicy`, logo acima da tag `<afp:AttributeRule attributeID="*">`:
-
-    ```xml
-<afp:AttributeRule attributeID="Shib-eduPerson-eduPersonPrincipalName">
-    <afp:PermitValueRule xsi:type="AttributeScopeRegex" regex="^rnp\.br$" />
-</afp:AttributeRule>
-    ```
-
-2. Gerar um novo certificado pro Shibboleth:
+1. Gerar um novo certificado pro Shibboleth:
 
     ```bash
 sudo shib-keygen -y 3 -h mconf.rnp.br -e https://mconf.rnp.br/shibboleth
@@ -39,7 +31,7 @@ sudo shib-keygen -y 3 -h mconf.rnp.br -e https://mconf.rnp.br/shibboleth
 
     O conteúdo do certifcado `sp-cert.pem` é o que deve ir dentro do arquivo de metadados que será incluído nos metadados da federação.
 
-3. No arquivo `/etc/shibboleth/shibboleth2.xml`, modifique a propriedade `backingFilePath` da tag `MetadataProvider` para `cafe-metadata.xml` (sem o path `/etc/shibboleth/` que costuma ter).
+2. No arquivo `/etc/shibboleth/shibboleth2.xml`, modifique a propriedade `backingFilePath` da tag `MetadataProvider` para `cafe-metadata.xml` (sem o path `/etc/shibboleth/` que costuma ter).
 
 
 Veja mais abaixo as configurações que deve feitas no portal para o Shibboleth.
@@ -53,7 +45,7 @@ Após instalar a aplicação, acessar o endereço `/login` da mesma (e.g. `http:
 
 Após entrar com a conta `admin`, a senha deste usuário pode ser modificada acessando a página "account".
 
-Acessar a página de configuração da aplicação (mais detalhes [aqui](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Configuring-the-Website-v2)) para configurar os campos abaixo. Alguns desses campos requerem que a aplicação seja reiniciada para serem aplicados. Para reiniciar a aplicação veja [esta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual-v2#restart).
+Acessar a página de configuração da aplicação (mais detalhes [aqui](https://github.com/mconf/mconf-web/wiki/Configuring-the-Website)) para configurar os campos abaixo. Alguns desses campos requerem que a aplicação seja reiniciada para serem aplicados. Para reiniciar a aplicação veja [esta página](https://github.com/mconf/mconf-web/wiki/Deployment#restart).
 
 Configurações básicas:
 
@@ -128,35 +120,45 @@ Atualizar a versão do software (baixar nova versão do branch `branch-v2`):
 ```bash
 cd ~/mconf-web/current
 git fetch origin
-git checkout branch-v2
-git pull origin branch-v2
+git checkout production
+git pull origin production
 ```
 
 Atualizar as dependências:
 
 ```bash
-git submodule update
 bundle install --without=development test
 ```
 
 Migrar o banco de dados:
 
 ```bash
-bundle exec rake db:migrate RAILS_ENV=production
+RAILS_ENV=production bundle exec rake db:migrate
 ```
 
-Atualizar a crontab:
+Recompilar os assets:
 
 ```bash
-bundle exec whenever --update-crontab mconf-web --set environment=production --roles db
+bundle exec rake RAILS_ENV=production RAILS_GROUPS=assets assets:precompile
 ```
 
-Mais detalhes sobre as versões do portal estão abaixo. Para o Mconf-Web base, changelog e road map estão [neste link](https://github.com/mconf/mconf-web/wiki/Mconf-Web-RoadMap).
+Mais detalhes sobre as versões do portal estão abaixo. Para o Mconf-Web base, changelog e road map estão [neste link](https://github.com/mconf/mconf-web/wiki/RoadMap).
 
-Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.com/mconf/mconf-web/wiki/Mconf-Web-Deployment-Manual-v2#restart).
+Por fim, **reiniciar o servidor**. Instruções [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment#restart).
 
 
 ## Changelog
 
 * [[Versão em produção|Changelog:-versão-em-produção]]
 * [[Versão em homologação|Changelog:-versão-em-homologação]]
+
+
+## Outros
+
+* Antigo código para restringir o acesso para algumas instituições nas configurações da CAFe. Edite o arquivo `/etc/shibboleth/attribute-policy.xml` e adicione o seguinte bloco dentro da tag `afp:AttributeFilterPolicy`, logo acima da tag `<afp:AttributeRule attributeID="*">`:
+
+    ```xml
+<afp:AttributeRule attributeID="Shib-eduPerson-eduPersonPrincipalName">
+    <afp:PermitValueRule xsi:type="AttributeScopeRegex" regex="^rnp\.br$" />
+</afp:AttributeRule>
+    ```
