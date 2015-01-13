@@ -4,11 +4,34 @@ O código da aplicação está em `https://github.com/mconf-rnp/mconf-web`, que 
 
 ## Instalação
 
-Seguir o guia padrão de instalação do Mconf-Web que está [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment), observando o seguinte:
+Será utilizado o guia de instalação do Mconf-Web base, exceto em uma seção, onde serão modificados alguns comandos. Portanto, siga o manual que está [nesta página](https://github.com/mconf/mconf-web/wiki/Deployment) e, na seção 3, utilize os comandos abaixo no lugar dos comandos no manual:
 
-* Na seção "[Download the application](https://github.com/mconf/mconf-web/wiki/Deployment#download-the-application)", baixar a aplicação do endereço `git://github.com/mconf-rnp/mconf-web.git`.
-* Ainda nessa, no `git checkout`, utilizar o comando: `git checkout production` para utilizar o branch `production`.
-  * Nota: para o portal de homologação, utilizar o branch `staging`.
+```bash
+$ sudo mkdir -p /var/www/mconf-web/current
+$ sudo chown mconf:www-data /var/www/mconf-web/current
+$ git clone git://github.com/mconf-rnp/mconf-web.git /var/www/mconf-web/current
+$ cd /var/www/mconf-web/current
+```
+
+Mude o código para a versão que você deseja utilizar:
+
+* Produção:
+
+    ```bash 
+    $ git checkout production
+    ```
+
+* Homologação:
+
+    ```bash 
+    $ git checkout staging
+    ```
+
+Finalize a seção instalando as dependências:
+
+```bash
+$ bundle install --path vendor/bundle --without=development test
+```
 
 ## Instalação e configuração shibboleth
 
