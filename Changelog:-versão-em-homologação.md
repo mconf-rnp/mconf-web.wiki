@@ -20,5 +20,6 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * [#1043] Option to change notifications from "by email" to "private message" wasn't working, since most notifications were being sent by email only. This option was now removed and all notifications are sent by email.
 * Fix issue with duplicated voice bridges. Increases the limit of rooms from 9999 (overall rooms in the db, not simultaneos) to 99999 (simultaneous). Now voice bridges are created by the web conference servers, not by Mconf-Web anymore.
 * Fix importing and exporting of users profiles to vcard.
+* Added missing translation of "Current Password" to pt-br.
 
 
