@@ -6,7 +6,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 ### 21/01/2015
 
 * [#1334, #1303, #1051] Improve cropping of user avatars and space logos. Now images can be cropped without a fixed aspect ratio, making it easier to crop some types of images (e.g. small images).
-* [#1414] Fix "(NoMethodError) "undefined method `logo' for #<Space:0x007f417f1cb8e0>"".
+* [#1414] Fix `(NoMethodError) "undefined method 'logo' for #<Space:0x007f417f1cb8e0>"`.
 * [#1413] Made the form to resend confirmation instructions work properly when the user is signed in.
 * [#1045] Added option for admins to confirm a user via interface. Currently only available for global admins.
 * [#1416] Fix "CanCan::AccessDenied when accessing #invite and #index of join requests".
