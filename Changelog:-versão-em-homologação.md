@@ -2,6 +2,13 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 Última revisão considerada: [73d889a76f](https://github.com/mconf-rnp/mconf-web/commit/73d889a76fdc807b37efd18acde8b2edd3490a87). Última atualização em ??/01/2015.
 
+### Next update
+
+* [#1424] Resque processes were not being stopped properly.
+
+Notes:
+* Requires an update in the config files of Monit for #1224
+
 
 ### 21/01/2015
 
