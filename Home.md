@@ -85,7 +85,7 @@ Configurações do SMTP para utilizar uma **conta do Gmail** (normalmente a mane
 * SMTP server: `smtp.gmail.com`
 * SMTP domain: `gmail.com`
 * SMTP port: `587`
-* Use TLS in SMTP: *--marcar--*
+* Use TLS in SMTP: *--não marcar--*
 * Auto start TLS in SMTP: *--marcar--*
 * SMTP authentication type: `plain`
 * SMTP sender: *--email e.g. rnp@gmail.com--*
