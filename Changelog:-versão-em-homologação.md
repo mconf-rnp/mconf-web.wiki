@@ -13,8 +13,6 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * [#1412] Unification of the mechanism used to send notifications. Now they all use recent activities and resque workers.
 * [#1421] Change the subject on emails sent by devise to include the site's name, as used on all the other emails.
 * [#1307] Now hovering some dates will show the exact day and time when the event occurred. (Any activity in the list of recent activities has a date when occurred, that is showed as "2 months ago". Hovering this will show the exact value: "March 10, 2015 15:02".)
-In the activity that shows when a meeting occurred, for example, i
-* [#1424] Resque processes were not being stopped properly.
 * [#1276] Prevent upload of attachments with the same name to a space.
 * [#1275] Create a recent activity when an attachment is uploaded.
 * [#1420] When a user is not signed in and access a page he has no access to, the user is now redirected to the sign in page instead of receiving a permission error (403).
