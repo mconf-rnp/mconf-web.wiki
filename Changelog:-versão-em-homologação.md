@@ -1,9 +1,9 @@
 Changelog para a versão atualmente em homologação. Inclui apenas as diferenças entre a versão em produção e a versão em homologação, que é normalmente mais atual. Para o changelog completo ver [[versão em produção|Changelog:-versão-em-produção]].
 
-Última revisão considerada: [0a846f205](https://github.com/mconf-rnp/mconf-web/commit/0a846f205c4a8ffdcc1d49f7d10064e6f9f97635). Última atualização em 21/01/2015.
+Última revisão considerada: [0a846f205](https://github.com/mconf-rnp/mconf-web/commit/0a846f205c4a8ffdcc1d49f7d10064e6f9f97635). Última atualização em 12/03/2015.
 
 
-### Next update, not online yet
+### 12/03/2015
 
 * [#1466] Added the flag "allow to record" in the user registration form.
 * [#1458] Fix invitations to join a space sent by global admins on spaces they were not admins of.
@@ -28,4 +28,4 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 Notes:
 * Requires an update in the config files of Monit for #1224.
 * Requires an upgrade to ruby 2.2.0 for #1333.
-
+  * Requires a reinstall of Passenger.
