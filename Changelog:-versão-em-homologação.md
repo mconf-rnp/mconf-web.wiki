@@ -2,7 +2,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 Última revisão considerada: [1bbc01da29](https://github.com/mconf-rnp/mconf-web/commit/1bbc01da29cd7fec6c690fe163da7ca1e3614ff4). Última atualização em 30/03/2015.
 
-### Em desenvolvimento
+### 30/03/2015
 
 * [#1532] Joining a conference in a tablet was opening the desktop client instead of the mobile client.
 * [#1482] Improve the options to playback/download recordings. Now they have tooltips and the "download" type will always download the recording instead of playing it in the browser.
