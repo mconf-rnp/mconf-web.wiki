@@ -1,6 +1,6 @@
 Changelog para a versão atualmente em homologação. Inclui apenas as diferenças entre a versão em produção e a versão em homologação, que é normalmente mais atual. Para o changelog completo ver [[versão em produção|Changelog:-versão-em-produção]].
 
-Última revisão considerada: [1bbc01da29](https://github.com/mconf-rnp/mconf-web/commit/1bbc01da29cd7fec6c690fe163da7ca1e3614ff4). Última atualização em 12/03/2015.
+Última revisão considerada: [1bbc01da29](https://github.com/mconf-rnp/mconf-web/commit/1bbc01da29cd7fec6c690fe163da7ca1e3614ff4). Última atualização em 30/03/2015.
 
 ### Em desenvolvimento
 
