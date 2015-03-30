@@ -1,9 +1,10 @@
 Changelog para a versão atualmente em homologação. Inclui apenas as diferenças entre a versão em produção e a versão em homologação, que é normalmente mais atual. Para o changelog completo ver [[versão em produção|Changelog:-versão-em-produção]].
 
-Última revisão considerada: [08839b2d07](https://github.com/mconf-rnp/mconf-web/commit/08839b2d07823d6cee7f37d6770b36fc4b7cdfad). Última atualização em 12/03/2015.
+Última revisão considerada: [1bbc01da29](https://github.com/mconf-rnp/mconf-web/commit/1bbc01da29cd7fec6c690fe163da7ca1e3614ff4). Última atualização em 12/03/2015.
 
 ### Em desenvolvimento
 
+* [#1532] Joining a conference in a tablet was opening the desktop client instead of the mobile client.
 * [#1482] Improve the options to playback/download recordings. Now they have tooltips and the "download" type will always download the recording instead of playing it in the browser.
 * [#1140, #1141] Now the application fetches and stores default web conference configurations, so the list of layouts is automatically updated to match the list in the web conference server.
 * [#1297] Now all emails use a default layout (very simple, only texts, links and the signature) and their contents were reviewed.
