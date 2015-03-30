@@ -2,6 +2,26 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 Última revisão considerada: [0a846f205](https://github.com/mconf-rnp/mconf-web/commit/0a846f205c4a8ffdcc1d49f7d10064e6f9f97635). Última atualização em 12/03/2015.
 
+### Em desenvolvimento
+
+* [#1140, #1141] Now the application fetches and stores default web conference configurations, so the list of layouts is automatically updated to match the list in the web conference server.
+* [#1297] Now all emails use a default layout (very simple, only texts, links and the signature) and their contents were reviewed.
+* [#1522] Use complete links in some important links in emails, so users can copy the link if clicking on it doesn't work.
+* [#1153] Allow admins to permanently remove spaces (not only disable them).
+* [#1481] Web conference rooms of private spaces are now created as public.
+* [#1472] Fix permission error when a global admin tried to join a room in a private space. Now he will be able to join the room as attendee without having to enter a password.
+* [#1469] Remove unnecessary emails when a user is registered by an admin and the flag "require admin approval" is set.
+* [#1050] Recent activity items are not created anymore when objects are updated but no information was changed (e.g. editing a post without changing its content).
+* [#978] Filter the types of images supported for logos. For now it only filters that the file should be an image, but not the type of image it can be.
+* [#1289] Require email confirmation when anonymous users register in an event. Also sends a link the user can use to cancel his registration in the event.
+* [#1220] Show login options when anonymous user is registering in an event, so he can choose to sign in or register anonymously.
+* [#1290] Allow people to cancel their participation in an event.
+* [#1052] Show only activities done by the user in his profile. Previously was showing all activity related to the user (that were not necessarily done by him/her).
+* [#1039] Show two ordering options in the list of spaces: by relevance and by name. The relevance ordering will first sort the spaces with the most recent activities and then sort by number of activities.
+* [#871] Use default error messages on "forgot password" and "resend confirmation instructions" forms. Prevents people from finding out if a given email is registered on the database or not, for security reasons.
+* Create a recent activity when the logo of a space is updated.
+* Update the footer copyright date to show the current year.
+* A few fixes and escapes to improve security.
 
 ### 12/03/2015
 
