@@ -6,6 +6,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 * [#1532] Joining a conference in a tablet was opening the desktop client instead of the mobile client.
 * [#1482] Improve the options to playback/download recordings. Now they have tooltips and the "download" type will always download the recording instead of playing it in the browser.
+* [#1530] Fix notifications not being sent when a user responds to a join request or an invitation.
 * [#1140, #1141] Now the application fetches and stores default web conference configurations, so the list of layouts is automatically updated to match the list in the web conference server.
 * [#1297] Now all emails use a default layout (very simple, only texts, links and the signature) and their contents were reviewed.
 * [#1522] Use complete links in some important links in emails, so users can copy the link if clicking on it doesn't work.
@@ -21,6 +22,7 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * [#1052] Show only activities done by the user in his profile. Previously was showing all activity related to the user (that were not necessarily done by him/her).
 * [#1039] Show two ordering options in the list of spaces: by relevance and by name. The relevance ordering will first sort the spaces with the most recent activities and then sort by number of activities.
 * [#871] Use default error messages on "forgot password" and "resend confirmation instructions" forms. Prevents people from finding out if a given email is registered on the database or not, for security reasons.
+* [#1511] Don't remove a user's posts when the user is removed. Posts will still appear in the application but will be shown as posted by a "removed user".
 * Create a recent activity when the logo of a space is updated.
 * Update the footer copyright date to show the current year.
 * A few fixes and escapes to improve security.
