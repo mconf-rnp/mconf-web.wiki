@@ -5,7 +5,7 @@ Changelog para a versão atualmente em produção.
 Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [aqui](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=).
 
 
-### 30/03/2015
+### 06/04/2015
 
 * [#1532] Joining a conference in a tablet was opening the desktop client instead of the mobile client.
 * [#1482] Improve the options to playback/download recordings. Now they have tooltips and the "download" type will always download the recording instead of playing it in the browser.
