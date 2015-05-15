@@ -1,5 +1,14 @@
 Changelog para a versão atualmente em homologação. Inclui apenas as diferenças entre a versão em produção e a versão em homologação, que é normalmente mais atual. Para o changelog completo ver [[versão em produção|Changelog:-versão-em-produção]].
 
-Última revisão considerada: [ceddf73fa85](https://github.com/mconf-rnp/mconf-web/commit/ceddf73fa852939da622588e4b2c8900a171c9b5). Última atualização em 06/04/2015.
+Última revisão considerada: [7e3de95e4a98](https://github.com/mconf-rnp/mconf-web/commit/7e3de95e4a9863ca636118eb221c436892f7971e). Última atualização em 15/05/2015.
 
--- _Atualmente sem nenhuma diferença pra versão em produção_ --
+### 15/05/2015
+
+* [#1415] Add js responses to common errors (404, 500, 403). Helps to prevent "UnknownFormat" errors.
+* [#1398] Fix `(ActionController::UnknownFormat) "ActionController::UnknownFormat"`.
+* [#1502] Fix error when an admin tried to accept his own request to join a space.
+* [#1512] Disable spaces when the last admin is removed (was already doing it when the user was disable, but not when the user was removed).
+* [#1503] Improved the search for users in the management page: allow multiple words in the text field and added the filters role (admin, user), account status (enabled, disabled), approval status (approved, not approved yet), "can record" flag.
+* [#1547] Form to invite people to a conference wasn't focusing the right component, which generated confusion and possible errors when submitting the form.
+* [#1554] The form to send feedback is not only be available to logged users.
+* [#1546] Fix background error when a recent activity for a join request ad an invalid owner.
