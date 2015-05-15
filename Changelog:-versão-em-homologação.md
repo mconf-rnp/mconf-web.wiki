@@ -12,3 +12,4 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 * [#1547] Form to invite people to a conference wasn't focusing the right component, which generated confusion and possible errors when submitting the form.
 * [#1554] The form to send feedback is not only be available to logged users.
 * [#1546] Fix background error when a recent activity for a join request ad an invalid owner.
+* [#1551] Fix invalid filters in `/manage/users` when the query is an email (e.g. `/manage/users?q=user%40mail.com` would open the correct page but the query input text would be `user%40mail.com` instead of the correct `user@mail.com`).
