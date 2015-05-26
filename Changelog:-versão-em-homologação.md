@@ -2,6 +2,16 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 Última revisão considerada: [7e3de95e4a98](https://github.com/mconf-rnp/mconf-web/commit/7e3de95e4a9863ca636118eb221c436892f7971e). Última atualização em 15/05/2015.
 
+### 26/05/2015
+
+* [#1588] Fix users not being automatically confirmed when created in an institution that is full.
+* [#1599] Institution admins are now not be able to create users if the institution is full and the recording flag is automatically set to false if there are still free slots to create users but there are no recording slots left.
+* [#1618] Fix downloaded attachments being always empty.
+* [#1616] Add "invitation-url" metadata to all meetings created. This attribute will be used by the mobile client to store a local list of "past meetings".
+* Modify resque's initialization process to allow the application to connect to an external redis server.
+* Update resque scripts to also work with a system-wide rbenv.
+
+
 ### 15/05/2015
 
 * [#1415] Add js responses to common errors (404, 500, 403). Helps to prevent "UnknownFormat" errors.
