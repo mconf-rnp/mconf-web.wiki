@@ -1,6 +1,13 @@
 Changelog para a versão atualmente em homologação. Inclui apenas as diferenças entre a versão em produção e a versão em homologação, que é normalmente mais atual. Para o changelog completo ver [[versão em produção|Changelog:-versão-em-produção]].
 
-Última revisão considerada: [0c05ad766f27](https://github.com/mconf-rnp/mconf-web/commit/0c05ad766f27a044fcdca921382639244f1d2d37). Última atualização em 26/05/2015.
+Última revisão considerada: [d3a60de1f5ea](https://github.com/mconf-rnp/mconf-web/commit/d3a60de1f5ea05b79b1061012ac435077f7c7822). Última atualização em 03/06/2015.
+
+### 03/06/2015
+
+* [#1504] Add options to filter institution admins and the users' institution in the user management page.
+* Strip domain from usernames that are emails for new LDAP users. When a user is being created after a sign in via LDAP, it will now auto remove the "@domain" part of the email in case the attribute in the username field is an email.
+* Add option to set the redis database that should be used, so now we can connect to an external redis server.
+
 
 ### 26/05/2015
 
