@@ -8,7 +8,7 @@ Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issu
 ### 09/06/2015
 
 * Allow sign in using email on LDAP. Now the user can enter the username or the email when signing in and both should work.
-* Strip domain from usernames that are emails when creating LDAP users. Useful for LDAP instances that have values that are emails on the field used to get the user's username. So values as "user-name@my-domain.com" will generate the username "user-name".
+* Strip domain from usernames that are emails when creating LDAP users. Useful for LDAP instances that have values that are emails on the field used to get the user's username. So values as `user-name@my-domain.com` will generate the username `user-name`.
 * Use case-insensitive search for users on LDAP sign in.
 
 
