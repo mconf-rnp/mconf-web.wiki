@@ -5,6 +5,13 @@ Changelog para a versão atualmente em produção.
 Lista de tarefas [aqui](http://dev.mconf.org/redmine/projects/mconf-web-rnp/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=) and [aqui](http://dev.mconf.org/redmine/projects/mconf-web/issues?utf8=%E2%9C%93&set_filter=1&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=fixed_version&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=updated_on&c%5B%5D=done_ratio&c%5B%5D=tags&group_by=).
 
 
+### 09/06/2015
+
+* Allow sign in using email on LDAP. Now the user can enter the username or the email when signing in and both should work.
+* Strip domain from usernames that are emails when creating LDAP users. Useful for LDAP instances that have values that are emails on the field used to get the user's username. So values as "user-name@my-domain.com" will generate the username "user-name".
+* Use case-insensitive search for users on LDAP sign in.
+
+
 ### 06/04/2015
 
 * [#1532] Joining a conference in a tablet was opening the desktop client instead of the mobile client.
