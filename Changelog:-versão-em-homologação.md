@@ -2,6 +2,14 @@ Changelog para a versão atualmente em homologação. Inclui apenas as diferenç
 
 Última revisão considerada: [d3a60de1f5ea](https://github.com/mconf-rnp/mconf-web/commit/d3a60de1f5ea05b79b1061012ac435077f7c7822). Última atualização em 03/06/2015.
 
+### _In development_
+
+* [#1651] New rake task to set a new dial number for all web conference rooms.
+
+Notes:
+
+* Set a dial number pattern in the website and run `rake mconf:generate_dial_numbers` to set dial numbers on all rooms.
+
 ### 03/06/2015
 
 * [#1504] Add options to filter institution admins and the users' institution in the user management page.
