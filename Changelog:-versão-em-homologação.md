@@ -26,6 +26,10 @@ Notes:
 * Modify resque's initialization process to allow the application to connect to an external redis server.
 * Update resque scripts to also work with a system-wide rbenv.
 
+Note:
+
+* Can update ruby to be installed system-wide.
+
 
 ### 15/05/2015
 
