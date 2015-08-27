@@ -1,1 +1,1 @@
-Esta página agora está em: https://wiki.rnp.br/display/MCONF/Changelog+do+Mconf-Web
+Esta página agora está em: https://wiki.rnp.br/display/portifolioservicosavancados/Changelog+do+Mconf-web
